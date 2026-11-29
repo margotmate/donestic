@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T09:11:06+01:00",
+  "updated_at": "2026-11-29T09:10:01+01:00",
   "events": [
     {
       "id": "digital-women-approved-2026-instituto-mas-mujeres",
@@ -152,6 +152,21 @@
       "verified_at": "2026-11-19T09:11:31+01:00"
     },
     {
+      "id": "make-ai-work-for-you-women-in-code-2026-12-03",
+      "name": "Make AI Work for You",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "deadline": null,
+      "location": "Online",
+      "mode": "online",
+      "organizer": "Women in Code",
+      "official_url": "https://luma.com/x0e0guw6",
+      "scope": "online",
+      "event_type": "taller",
+      "language": "fr",
+      "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
       "id": "n8n-automateher-barcelona-2026",
       "name": "n8n Barcelona: AutomateHER Workshop",
       "start_date": "2026-12-07",
@@ -242,6 +257,21 @@
       "verified_at": "2026-11-15T09:10:00+01:00"
     },
     {
+      "id": "build-first-app-ai-women-in-code-2026-12-13",
+      "name": "Build Your First App with AI",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "deadline": null,
+      "location": "Online",
+      "mode": "online",
+      "organizer": "Women in Code",
+      "official_url": "https://luma.com/p2gml16j",
+      "scope": "online",
+      "event_type": "taller",
+      "language": "en",
+      "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
       "id": "mujer-ia-resultados-aprendizajes-2026-fundacion-santa-maria-la-real",
       "name": "La IA como herramienta de inclusión: Mujer IA comparte sus resultados y aprendizajes",
       "start_date": "2026-12-14",
@@ -287,6 +317,21 @@
       "verified_at": "2026-11-23T09:10:05+01:00"
     },
     {
+      "id": "start-career-tech-women-in-code-2027-01-14",
+      "name": "Start Your Career in Tech",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "deadline": null,
+      "location": "Online",
+      "mode": "online",
+      "organizer": "Women in Code",
+      "official_url": "https://luma.com/avxbto69",
+      "scope": "online",
+      "event_type": "taller",
+      "language": "fr",
+      "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
       "id": "grace-hopper-celebration-india-2027",
       "name": "Grace Hopper Celebration India 2027",
       "start_date": "2027-01-20",
@@ -330,6 +375,51 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-11-21T09:10:01+01:00"
+    },
+    {
+      "id": "dona-tech-labs-presencia-digital-2027-tecnocampus",
+      "name": "Tallers Dona Tech Labs: Presència digital professional",
+      "start_date": "2027-01-26",
+      "end_date": "2027-01-26",
+      "deadline": null,
+      "location": "Presencial (sede por confirmar)",
+      "mode": "presencial",
+      "organizer": "TecnoCampus",
+      "official_url": "https://agenda.tecnocampus.cat/159989/detail/tallers-dona-tech-labs-presencia-digital-professional.html",
+      "scope": "catalunya",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
+      "id": "boost-job-search-ai-women-in-code-2027-01-28",
+      "name": "Boost Your Job Search with AI",
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "deadline": null,
+      "location": "Paris 1 Panthéon-Sorbonne University, París, Francia",
+      "mode": "presencial",
+      "organizer": "Women in Code",
+      "official_url": "https://luma.com/ita1av1o",
+      "scope": "internacional",
+      "event_type": "taller",
+      "language": "fr",
+      "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
+      "id": "stem-for-girls-2027-uc3m",
+      "name": "Viernes STEM for Girls",
+      "start_date": "2027-02-05",
+      "end_date": "2027-02-05",
+      "deadline": null,
+      "location": "Campus de Leganés, Universidad Carlos III de Madrid, Leganés, España",
+      "mode": "presencial",
+      "organizer": "Universidad Carlos III de Madrid",
+      "official_url": "https://www.uc3m.es/ss/Satellite/Secundaria/es/TextoDosColumnas/1371492578636/",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
       "id": "womenhack-barcelona-2027-02-09",
@@ -392,6 +482,21 @@
       "verified_at": "2026-11-28T09:11:06+01:00"
     },
     {
+      "id": "iv-encuentro-nina-mujer-ciencia-2027-fundacion-conecta",
+      "name": "IV Encuentro de la Niña y la Mujer en la Ciencia: inspirando a las futuras científicas e ingenieras",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-19",
+      "deadline": null,
+      "location": "La Nave, Madrid, España",
+      "mode": "presencial",
+      "organizer": "Fundación Conecta",
+      "official_url": "https://lanavemadrid.com/event/iv-encuentro-de-la-nina-y-la-mujer-en-la-ciencia-inspirando-a-las-futuras-cientificas-e-ingenieras/",
+      "scope": "espana",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
       "id": "women-in-tech-fest-sydney-2027",
       "name": "Women in Tech Fest 2027",
       "start_date": "2027-02-23",
@@ -420,6 +525,21 @@
       "event_type": "congreso",
       "language": null,
       "verified_at": "2026-11-28T09:11:06+01:00"
+    },
+    {
+      "id": "first-ai-agent-without-coding-women-in-code-2027-02-25",
+      "name": "Build Your First AI Agent Without Coding",
+      "start_date": "2027-02-25",
+      "end_date": "2027-02-25",
+      "deadline": null,
+      "location": "Paris 1 Panthéon-Sorbonne University, París, Francia",
+      "mode": "presencial",
+      "organizer": "Women in Code",
+      "official_url": "https://luma.com/3wftn8z5",
+      "scope": "internacional",
+      "event_type": "taller",
+      "language": "fr",
+      "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
       "id": "ocwic-2027-ohio-celebration-women-computing",
@@ -452,6 +572,21 @@
       "verified_at": "2026-11-14T09:10:00+01:00"
     },
     {
+      "id": "womenhack-madrid-2027-03-09",
+      "name": "WomenHack - Madrid",
+      "start_date": "2027-03-09",
+      "end_date": "2027-03-09",
+      "deadline": null,
+      "location": "Madrid, España",
+      "mode": "presencial",
+      "organizer": "WomenHack",
+      "official_url": "https://womenhack.com/events/spain/madrid/",
+      "scope": "espana",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
       "id": "empower-women-tech-awards-2027",
       "name": "Empower Women in Tech Awards 2027",
       "start_date": "2027-03-11",
@@ -465,6 +600,21 @@
       "event_type": "premio",
       "language": "en",
       "verified_at": "2026-11-14T09:10:00+01:00"
+    },
+    {
+      "id": "dona-tech-labs-automatitzacio-2027-tecnocampus",
+      "name": "Tallers Dona Tech Labs: Automatització i processos digitals",
+      "start_date": "2027-03-16",
+      "end_date": "2027-03-16",
+      "deadline": null,
+      "location": "Presencial (sede por confirmar)",
+      "mode": "presencial",
+      "organizer": "TecnoCampus",
+      "official_url": "https://agenda.tecnocampus.cat/159991/detail/tallers-dona-tech-labs-automatitzacio-i-processos-digitals.html",
+      "scope": "catalunya",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
       "id": "wicys-in-person-conference-2027",
@@ -587,6 +737,21 @@
       "verified_at": "2026-11-14T09:10:00+01:00"
     },
     {
+      "id": "dona-tech-labs-gestio-digital-2027-tecnocampus",
+      "name": "Tallers Dona Tech Labs: Organització i gestió digital del negoci",
+      "start_date": "2027-05-25",
+      "end_date": "2027-05-25",
+      "deadline": null,
+      "location": "Presencial (sede por confirmar)",
+      "mode": "presencial",
+      "organizer": "TecnoCampus",
+      "official_url": "https://agenda.tecnocampus.cat/160004/detail/tallers-dona-tech-labs-organitzacio-i-gestio-digital-del-negoci.html",
+      "scope": "catalunya",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
       "id": "wtsfest-portland-women-in-tech-seo-2027-06-03",
       "name": "WTSFest Portland",
       "start_date": "2027-06-03",
@@ -622,14 +787,29 @@
       "start_date": "2027-06-16",
       "end_date": "2027-06-17",
       "deadline": null,
-      "location": "Varsovia, Polonia",
-      "mode": "presencial",
+      "location": "EXPO XXI, Varsovia, Polonia y online",
+      "mode": "híbrido",
       "organizer": "Perspektywy Education Foundation",
       "official_url": "https://womenintechsummit.pl/",
       "scope": "internacional",
       "event_type": "congreso",
       "language": "en",
-      "verified_at": "2026-11-14T09:10:00+01:00"
+      "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
+      "id": "dona-tech-labs-dades-decisions-2027-tecnocampus",
+      "name": "Tallers Dona Tech Labs: Dades i presa de decisions",
+      "start_date": "2027-07-06",
+      "end_date": "2027-07-06",
+      "deadline": null,
+      "location": "Presencial (sede por confirmar)",
+      "mode": "presencial",
+      "organizer": "TecnoCampus",
+      "official_url": "https://agenda.tecnocampus.cat/160010/detail/tallers-dona-tech-labs-dades-i-presa-de-decisions.html",
+      "scope": "catalunya",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
       "id": "we27-swe-annual-conference",
