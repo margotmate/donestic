@@ -1,21 +1,6 @@
 {
-  "updated_at": "2026-11-29T09:10:01+01:00",
+  "updated_at": "2026-11-30T09:10:01+01:00",
   "events": [
-    {
-      "id": "digital-women-approved-2026-instituto-mas-mujeres",
-      "name": "Formación Digital Women Approved",
-      "start_date": "2026-11-24",
-      "end_date": "2026-12-09",
-      "deadline": null,
-      "location": "Online (Catalunya)",
-      "mode": "online",
-      "organizer": "Instituto Más Mujeres",
-      "official_url": "https://institutomasmujeres.com/ca/formacion-digital-women-approved/",
-      "scope": "catalunya",
-      "event_type": "taller",
-      "language": "ca",
-      "verified_at": "2026-11-14T09:10:00+01:00"
-    },
     {
       "id": "european-prize-women-innovators-2027-eic-eit",
       "name": "European Prize for Women Innovators 2027",
@@ -167,6 +152,21 @@
       "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
+      "id": "women-in-tech-impact-lab-negotiation-heise-2026-12-04",
+      "name": "Women in Tech Impact Labs: The Art of Negotiation & Strategic Self-Marketing",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "deadline": null,
+      "location": "Online",
+      "mode": "online",
+      "organizer": "Women in Tech by heise",
+      "official_url": "https://www.women-heise.tech/en-gb/events2026",
+      "scope": "online",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-11-30T09:10:01+01:00"
+    },
+    {
       "id": "n8n-automateher-barcelona-2026",
       "name": "n8n Barcelona: AutomateHER Workshop",
       "start_date": "2026-12-07",
@@ -300,6 +300,21 @@
       "event_type": "jornada",
       "language": "en",
       "verified_at": "2026-11-24T09:11:19+01:00"
+    },
+    {
+      "id": "women-techeu-sixth-infoday-2027-01-12",
+      "name": "Women TechEU 6th InfoDay",
+      "start_date": "2027-01-12",
+      "end_date": "2027-01-12",
+      "deadline": null,
+      "location": "Online (10:00, hora de Bruselas)",
+      "mode": "online",
+      "organizer": "Women TechEU",
+      "official_url": "https://womentecheurope.eu/infodays/",
+      "scope": "online",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-11-30T09:10:01+01:00"
     },
     {
       "id": "women-techeu-2-eic-open-call-2026-sploro",
