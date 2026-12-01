@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-11-30T09:10:01+01:00",
+  "updated_at": "2026-12-01T09:11:39+01:00",
   "events": [
+    {
+      "id": "mujeres-rurales-conectadas-uned-2026",
+      "name": "Ciclo formativo online Mujeres Rurales Conectadas",
+      "start_date": "2026-11-10",
+      "end_date": "2026-12-16",
+      "deadline": null,
+      "location": "Online (España; 18:30-20:00, hora peninsular)",
+      "mode": "online",
+      "organizer": "UNED, proyecto MujerRural-IAHu",
+      "official_url": "https://blogs.uned.es/mujerrural-iahu/talleres-y-jornadas/",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": "es",
+      "verified_at": "2026-12-01T09:11:39+01:00"
+    },
+    {
+      "id": "digital-women-approved-grupo-2-instituto-mas-mujeres-2026",
+      "name": "Digital Women Approved: grupo 2",
+      "start_date": "2026-11-24",
+      "end_date": "2026-12-09",
+      "deadline": null,
+      "location": "Online (Catalunya; hora peninsular)",
+      "mode": "online",
+      "organizer": "Instituto Más Mujeres",
+      "official_url": "https://institutomasmujeres.com/ca/formacion-digital-women-approved/",
+      "scope": "catalunya",
+      "event_type": "taller",
+      "language": "ca",
+      "verified_at": "2026-12-01T09:11:39+01:00"
+    },
     {
       "id": "european-prize-women-innovators-2027-eic-eit",
       "name": "European Prize for Women Innovators 2027",
@@ -735,6 +765,21 @@
       "event_type": "otro",
       "language": null,
       "verified_at": "2026-11-20T09:10:02+01:00"
+    },
+    {
+      "id": "women-in-tech-london-summit-femtechconf-2027",
+      "name": "Women in Tech London Summit 2027",
+      "start_date": "2027-05-14",
+      "end_date": "2027-05-14",
+      "deadline": null,
+      "location": "Londres, Reino Unido",
+      "mode": "presencial",
+      "organizer": "FemTechConf Women in Tech EMEA Event Series",
+      "official_url": "https://www.eventbrite.com/e/women-in-tech-london-summit-2027-tickets-1998880912618",
+      "scope": "internacional",
+      "event_type": "congreso",
+      "language": null,
+      "verified_at": "2026-12-01T09:11:39+01:00"
     },
     {
       "id": "women-tech-global-conference-2027",
