@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T09:11:39+01:00",
+  "updated_at": "2026-12-02T09:10:02+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -30,51 +30,6 @@
       "event_type": "taller",
       "language": "ca",
       "verified_at": "2026-12-01T09:11:39+01:00"
-    },
-    {
-      "id": "european-prize-women-innovators-2027-eic-eit",
-      "name": "European Prize for Women Innovators 2027",
-      "start_date": "2026-09-02",
-      "end_date": "2027-06-30",
-      "deadline": "2026-12-01",
-      "location": "Online (Unión Europea y países asociados a Horizonte Europa)",
-      "mode": "online",
-      "organizer": "European Innovation Council y European Institute of Innovation and Technology",
-      "official_url": "https://eic.ec.europa.eu/eic-prizes/european-prize-women-innovators-powered-eic-eit_en",
-      "scope": "internacional",
-      "event_type": "premio",
-      "language": "multilingüe",
-      "verified_at": "2026-11-14T09:10:00+01:00"
-    },
-    {
-      "id": "london-witchmas-women-tech-cyber-2026-12-01",
-      "name": "London WiTCHMAS - Women in Tech & Cyber",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "deadline": null,
-      "location": "79-81 Paul Street, Londres, Reino Unido",
-      "mode": "presencial",
-      "organizer": "Women in Tech and Cyber Hub (WiTCH)",
-      "official_url": "https://luma.com/y80dxwwu",
-      "scope": "internacional",
-      "event_type": "otro",
-      "language": "en",
-      "verified_at": "2026-11-17T09:10:00+01:00"
-    },
-    {
-      "id": "pioneras-futuro-fundacion-telefonica-2026-12-01",
-      "name": "Pioneras del Futuro: ciencia, tecnología e innovación",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "deadline": null,
-      "language": null,
-      "verified_at": "2026-11-26T09:10:01+01:00",
-      "location": "Espacio Fundación Telefónica, Madrid, España",
-      "mode": "presencial",
-      "organizer": "Espacio Fundación Telefónica y Embajada de Suecia en España",
-      "official_url": "https://espacio.fundaciontelefonica.com/evento/pioneras-del-futuro-ciencia-tecnologia-e-innovacion/",
-      "scope": "espana",
-      "event_type": "jornada"
     },
     {
       "id": "spec-shift-self-salesforce-barcelona-2026-12-02",
@@ -332,6 +287,21 @@
       "verified_at": "2026-11-24T09:11:19+01:00"
     },
     {
+      "id": "advent-cyber-ctf-equipo-yes-we-tech-2026-12-18",
+      "name": "Advent of Cyber: tu primer CTF en equipo",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "deadline": null,
+      "location": "Google Safety Engineering Center, Málaga, España",
+      "mode": "presencial",
+      "organizer": "Yes We Tech y Google GSEC Málaga",
+      "official_url": "https://www.yeswetech.org/eventos/advent-of-cyber-tu-primer-ctf-en-equipo/",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-02T09:10:02+01:00"
+    },
+    {
       "id": "women-techeu-sixth-infoday-2027-01-12",
       "name": "Women TechEU 6th InfoDay",
       "start_date": "2027-01-12",
@@ -375,6 +345,21 @@
       "event_type": "taller",
       "language": "fr",
       "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
+      "id": "margaret-awards-2027-jfd",
+      "name": "Margaret Awards 2027",
+      "start_date": "2026-11-04",
+      "end_date": "2027-01-15",
+      "deadline": "2027-01-15",
+      "location": "Online (Europa; cierre a medianoche, hora de París)",
+      "mode": "online",
+      "organizer": "JFD (Join Forces & Dare)",
+      "official_url": "https://www.joinjfd.com/en/margaret-awards-2027/",
+      "scope": "internacional",
+      "event_type": "premio",
+      "language": "multilingüe",
+      "verified_at": "2026-12-02T09:10:02+01:00"
     },
     {
       "id": "grace-hopper-celebration-india-2027",
