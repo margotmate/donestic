@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:10:02+01:00",
+  "updated_at": "2026-12-03T09:11:14+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -30,51 +30,6 @@
       "event_type": "taller",
       "language": "ca",
       "verified_at": "2026-12-01T09:11:39+01:00"
-    },
-    {
-      "id": "spec-shift-self-salesforce-barcelona-2026-12-02",
-      "name": "Spec, Shift & Self: Building, Changing and Believing in the AI Era",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "deadline": null,
-      "location": "Aticco Diagrame, Barcelona, Catalunya, España",
-      "mode": "presencial",
-      "organizer": "Salesforce Women in Tech Group, Barcelona",
-      "official_url": "https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-women-in-tech-group-barcelona-spain-presents-spec-shift-amp-self-building-changing-and-believing-in-the-ai-era/",
-      "scope": "catalunya",
-      "event_type": "jornada",
-      "language": null,
-      "verified_at": "2026-11-17T09:10:00+01:00"
-    },
-    {
-      "id": "speed-networking-womantech-barcelona-2026-12-02",
-      "name": "Online Networking for Woman in Tech (Europe)",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "deadline": null,
-      "location": "Online",
-      "mode": "online",
-      "organizer": "womanTech Barcelona",
-      "official_url": "https://www.meetup.com/woman-in-technogy-barcelona/events/315794325/",
-      "scope": "online",
-      "event_type": "otro",
-      "language": "en",
-      "verified_at": "2026-11-24T09:11:19+01:00"
-    },
-    {
-      "id": "edtech-x-women-edutech-cluster-2026-12-02",
-      "name": "EdTech X Women",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "deadline": null,
-      "language": null,
-      "verified_at": "2026-11-26T09:10:01+01:00",
-      "location": "Espai Lidera, Barcelona, Catalunya, España y online",
-      "mode": "híbrido",
-      "organizer": "EduTech Cluster",
-      "official_url": "https://edutechcluster.org/eventos/edtech-x-women/",
-      "scope": "catalunya",
-      "event_type": "jornada"
     },
     {
       "id": "women-tech-ai-awards-2026-womentech-network",
@@ -150,6 +105,21 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-11-30T09:10:01+01:00"
+    },
+    {
+      "id": "pyladiescon-pyladies-2026-12-05",
+      "name": "PyLadiesCon 2026",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-07",
+      "deadline": null,
+      "location": "Online (múltiples zonas horarias)",
+      "mode": "online",
+      "organizer": "PyLadies",
+      "official_url": "https://2026.conference.pyladies.com/en/",
+      "scope": "online",
+      "event_type": "congreso",
+      "language": "multilingüe",
+      "verified_at": "2026-12-03T09:11:14+01:00"
     },
     {
       "id": "n8n-automateher-barcelona-2026",
