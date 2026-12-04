@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:11:14+01:00",
+  "updated_at": "2026-12-04T09:10:55+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -32,64 +32,19 @@
       "verified_at": "2026-12-01T09:11:39+01:00"
     },
     {
-      "id": "women-tech-ai-awards-2026-womentech-network",
-      "name": "Women in Tech & AI Awards 2026",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
+      "id": "ciclo-capacitacion-digital-elena-arnedo-madrid-2026",
+      "name": "Ciclo de capacitación digital",
+      "start_date": "2026-11-24",
+      "end_date": "2026-12-22",
       "deadline": null,
-      "location": "Online",
-      "mode": "online",
-      "organizer": "WomenTech Network",
-      "official_url": "https://www.womentech.net/women-in-tech-ai-awards",
-      "scope": "online",
-      "event_type": "premio",
-      "language": "en",
-      "verified_at": "2026-11-14T09:10:00+01:00"
-    },
-    {
-      "id": "women-in-tech-global-awards-2026",
-      "name": "Women in Tech Global Awards 2026",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "deadline": null,
-      "location": "París, Francia",
+      "location": "Espacio de Igualdad Elena Arnedo Soriano, Madrid, España",
       "mode": "presencial",
-      "organizer": "Women in Tech Global",
-      "official_url": "https://womenintech-awards.com/",
-      "scope": "internacional",
-      "event_type": "premio",
-      "language": "en",
-      "verified_at": "2026-11-16T09:10:00+01:00"
-    },
-    {
-      "id": "iii-junteras-yes-we-tech-malaga-2026-12-03",
-      "name": "III Junteras YWT",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "deadline": null,
-      "location": "42 Málaga Fundación Telefónica, Málaga, España",
-      "mode": "presencial",
-      "organizer": "Yes We Tech",
-      "official_url": "https://www.yeswetech.org/eventos/iii-junteras-ywt/",
+      "organizer": "Espacio de Igualdad Elena Arnedo Soriano, Ayuntamiento de Madrid",
+      "official_url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Carabanchel/Ciclo-de-capacitacion-digital/?vgnextchannel=a48aca5d5fb96010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=63e50a5e01391910VgnVCM1000001d4a900aRCRD",
       "scope": "espana",
-      "event_type": "otro",
-      "language": "es",
-      "verified_at": "2026-11-19T09:11:31+01:00"
-    },
-    {
-      "id": "make-ai-work-for-you-women-in-code-2026-12-03",
-      "name": "Make AI Work for You",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "deadline": null,
-      "location": "Online",
-      "mode": "online",
-      "organizer": "Women in Code",
-      "official_url": "https://luma.com/x0e0guw6",
-      "scope": "online",
       "event_type": "taller",
-      "language": "fr",
-      "verified_at": "2026-11-29T09:10:01+01:00"
+      "language": null,
+      "verified_at": "2026-12-04T09:10:55+01:00"
     },
     {
       "id": "women-in-tech-impact-lab-negotiation-heise-2026-12-04",
@@ -105,6 +60,21 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-11-30T09:10:01+01:00"
+    },
+    {
+      "id": "mujeres-cercania-talleres-virtuales-guanajuato-2026",
+      "name": "Mujeres en CercanIA: talleres virtuales de creación de imágenes y ciberseguridad",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-10",
+      "deadline": null,
+      "location": "Online (Guanajuato, México)",
+      "mode": "online",
+      "organizer": "Secretaría de las Mujeres e Instituto de Innovación, Ciencia y Emprendimiento para la Competitividad del Estado de Guanajuato",
+      "official_url": "https://boletines.guanajuato.gob.mx/2026/12/02/impulsa-gobierno-de-la-gente-autonomia-digital-de-las-mujeres-con-talleres-gratuitos-de-inteligencia-artificial/",
+      "scope": "online",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-04T09:10:55+01:00"
     },
     {
       "id": "pyladiescon-pyladies-2026-12-05",
@@ -255,6 +225,21 @@
       "event_type": "jornada",
       "language": "en",
       "verified_at": "2026-11-24T09:11:19+01:00"
+    },
+    {
+      "id": "clausura-axi-crea-tech-autonomas-igualdad-2026-12-17",
+      "name": "Evento de clausura de AxI Crea-Tech: Empoderamiento Digital y Eco-Diseño con IA",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "deadline": null,
+      "location": "Online (España; 10:00 hora peninsular)",
+      "mode": "online",
+      "organizer": "Autónomas por la Igualdad",
+      "official_url": "https://autonomasporlaigualdad.org/axi-crea-tech/",
+      "scope": "espana",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-12-04T09:10:55+01:00"
     },
     {
       "id": "advent-cyber-ctf-equipo-yes-we-tech-2026-12-18",
@@ -690,6 +675,21 @@
       "event_type": "congreso",
       "language": "en",
       "verified_at": "2026-11-15T09:10:00+01:00"
+    },
+    {
+      "id": "women-in-tech-malaga-conference-2027-04-22",
+      "name": "Women in Tech Málaga Conference 2027",
+      "start_date": "2027-04-22",
+      "end_date": "2027-04-22",
+      "deadline": "2026-12-31",
+      "location": "Málaga, España",
+      "mode": "presencial",
+      "organizer": "Women in Tech Málaga",
+      "official_url": "https://sessionize.com/women-in-tech-malaga-conference-2027/",
+      "scope": "espana",
+      "event_type": "congreso",
+      "language": null,
+      "verified_at": "2026-12-04T09:10:55+01:00"
     },
     {
       "id": "wicys-virtual-conference-2027",
