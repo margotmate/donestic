@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:10:55+01:00",
+  "updated_at": "2026-12-05T09:11:25+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -45,21 +45,6 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-12-04T09:10:55+01:00"
-    },
-    {
-      "id": "women-in-tech-impact-lab-negotiation-heise-2026-12-04",
-      "name": "Women in Tech Impact Labs: The Art of Negotiation & Strategic Self-Marketing",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "deadline": null,
-      "location": "Online",
-      "mode": "online",
-      "organizer": "Women in Tech by heise",
-      "official_url": "https://www.women-heise.tech/en-gb/events2026",
-      "scope": "online",
-      "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-11-30T09:10:01+01:00"
     },
     {
       "id": "mujeres-cercania-talleres-virtuales-guanajuato-2026",
@@ -182,6 +167,21 @@
       "verified_at": "2026-11-15T09:10:00+01:00"
     },
     {
+      "deadline": null,
+      "mode": "presencial",
+      "scope": "catalunya",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-12-05T09:11:25+01:00",
+      "id": "demo-day-construyendo-vonage-femcoders-2026-12-11",
+      "name": "Demo Day: Construyendo con Vonage",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "location": "AI Campus Barcelona, Barcelona, Catalunya, España",
+      "organizer": "FemCoders Club, Vonage y AI Campus Barcelona",
+      "official_url": "https://www.aicampus.barcelona/program/demo-day-construyendo-con-vonage-2026-12-11"
+    },
+    {
       "id": "build-first-app-ai-women-in-code-2026-12-13",
       "name": "Build Your First App with AI",
       "start_date": "2026-12-13",
@@ -212,6 +212,21 @@
       "verified_at": "2026-11-18T09:10:00+01:00"
     },
     {
+      "deadline": null,
+      "mode": "presencial",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-05T09:11:25+01:00",
+      "id": "taller-digital-canva-carme-chacon-2026-12-14",
+      "name": "Taller digital CANVA",
+      "start_date": "2026-12-14",
+      "end_date": "2026-12-21",
+      "location": "Espacio de Igualdad Carme Chacón, Madrid, España",
+      "organizer": "Espacio de Igualdad Carme Chacón, Ayuntamiento de Madrid",
+      "official_url": "https://www.madrid.es/UnidadesDescentralizadas/IgualdadDeOportunidades/ContenidosBasicos/Actividades/EspaciosdeIgualdad/2026/programacionmeses/12.diciembre/CarmeChaconDiciembre2026.pdf"
+    },
+    {
       "id": "leading-ethical-ai-data-governance-womentech-2026-12-16",
       "name": "Leading With Ethical AI: Why Trust Starts With Data Governance",
       "start_date": "2026-12-16",
@@ -225,6 +240,21 @@
       "event_type": "jornada",
       "language": "en",
       "verified_at": "2026-11-24T09:11:19+01:00"
+    },
+    {
+      "deadline": null,
+      "mode": "presencial",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-05T09:11:25+01:00",
+      "id": "acercandonos-ia-maria-maeztu-2026-12-16",
+      "name": "Acercándonos a la IA",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-23",
+      "location": "Espacio de Igualdad María de Maeztu, Madrid, España",
+      "organizer": "Espacio de Igualdad María de Maeztu, Ayuntamiento de Madrid",
+      "official_url": "https://www.madrid.es/UnidadesDescentralizadas/IgualdadDeOportunidades/ContenidosBasicos/Actividades/EspaciosdeIgualdad/2026/programacionmeses/12.diciembre/MariaDeMaeztuDiciembre2026.pdf"
     },
     {
       "id": "clausura-axi-crea-tech-autonomas-igualdad-2026-12-17",
@@ -255,6 +285,21 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-12-02T09:10:02+01:00"
+    },
+    {
+      "deadline": null,
+      "mode": "presencial",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-05T09:11:25+01:00",
+      "id": "certificado-digital-clara-campoamor-2026-12-21",
+      "name": "Consigue tu certificado digital",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "location": "Espacio de Igualdad Clara Campoamor, Villaverde, Madrid, España",
+      "organizer": "Espacio de Igualdad Clara Campoamor, Ayuntamiento de Madrid",
+      "official_url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Igualdad-y-diversidad/Espacios-de-Igualdad/Actividades-de-los-Espacios-de-Igualdad/Consigue-tu-certificado-digital/?vgnextchannel=02d2eda461eaa710VgnVCM2000001f4a900aRCRD&vgnextfmt=default&vgnextoid=7ca4e1bfcf032a10VgnVCM100000891ecb1aRCRD"
     },
     {
       "id": "women-techeu-sixth-infoday-2027-01-12",
