@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:11:25+01:00",
+  "updated_at": "2026-12-06T09:10:01+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -300,6 +300,36 @@
       "location": "Espacio de Igualdad Clara Campoamor, Villaverde, Madrid, España",
       "organizer": "Espacio de Igualdad Clara Campoamor, Ayuntamiento de Madrid",
       "official_url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Igualdad-y-diversidad/Espacios-de-Igualdad/Actividades-de-los-Espacios-de-Igualdad/Consigue-tu-certificado-digital/?vgnextchannel=02d2eda461eaa710VgnVCM2000001f4a900aRCRD&vgnextfmt=default&vgnextoid=7ca4e1bfcf032a10VgnVCM100000891ecb1aRCRD"
+    },
+    {
+      "id": "clave-pin-certificado-digital-maria-moliner-2026-12-28",
+      "name": "Cl@ve PIN y certificado digital",
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-28",
+      "deadline": null,
+      "location": "Espacio de Igualdad María Moliner, Villa de Vallecas, Madrid, España",
+      "mode": "presencial",
+      "organizer": "Espacio de Igualdad María Moliner, Ayuntamiento de Madrid",
+      "official_url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Igualdad-y-diversidad/Actividades-y-eventos/Cl-ve-PIN-y-certificado-digital/?vgnextchannel=0739aaa26f535510VgnVCM1000008a4a900aRCRD&vgnextfmt=default&vgnextoid=7cf70a9f709e8710VgnVCM2000001f4a900aRCRD",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-06T09:10:01+01:00"
+    },
+    {
+      "id": "ia-servicio-ocio-clara-campoamor-2026-12-29",
+      "name": "La IA al servicio de mi ocio",
+      "start_date": "2026-12-29",
+      "end_date": "2026-12-29",
+      "deadline": null,
+      "location": "Espacio de Igualdad Clara Campoamor, Villaverde, Madrid, España",
+      "mode": "presencial",
+      "organizer": "Espacio de Igualdad Clara Campoamor, Ayuntamiento de Madrid",
+      "official_url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Igualdad-y-diversidad/Espacios-de-Igualdad/Actividades-de-los-Espacios-de-Igualdad/La-IA-al-servicio-de-mi-ocio/?vgnextchannel=02d2eda461eaa710VgnVCM2000001f4a900aRCRD&vgnextfmt=default&vgnextoid=fcb2e1bfcf032a10VgnVCM100000891ecb1aRCRD",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-06T09:10:01+01:00"
     },
     {
       "id": "women-techeu-sixth-infoday-2027-01-12",
