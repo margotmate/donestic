@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:10:01+01:00",
+  "updated_at": "2026-12-07T09:10:03+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -129,12 +129,12 @@
       "deadline": null,
       "location": "Online",
       "mode": "online",
-      "organizer": "WomenTech Network",
-      "official_url": "https://www.womentech.net/women-in-tech-global",
+      "organizer": "EY y WomenTech Network",
+      "official_url": "https://www.womentech.net/events/own-your-influence-women-leading-technology-transformation-change",
       "scope": "online",
       "event_type": "otro",
       "language": "en",
-      "verified_at": "2026-11-14T09:10:00+01:00"
+      "verified_at": "2026-12-07T09:10:03+01:00"
     },
     {
       "id": "presentacion-technovation-girls-usera-2026-power-to-code",
@@ -332,6 +332,21 @@
       "verified_at": "2026-12-06T09:10:01+01:00"
     },
     {
+      "id": "engineering-sustainability-womentech-2027-01-07",
+      "name": "Engineering for Sustainability: Using Data to Protect Resources at Global Scale",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "deadline": null,
+      "verified_at": "2026-12-07T09:10:03+01:00",
+      "location": "Online",
+      "mode": "online",
+      "organizer": "WomenTech Network",
+      "official_url": "https://www.womentech.net/events/engineering-sustainability-using-data-protect-resources-global-scale",
+      "scope": "online",
+      "event_type": "jornada",
+      "language": null
+    },
+    {
       "id": "women-techeu-sixth-infoday-2027-01-12",
       "name": "Women TechEU 6th InfoDay",
       "start_date": "2027-01-12",
@@ -390,6 +405,21 @@
       "event_type": "premio",
       "language": "multilingüe",
       "verified_at": "2026-12-02T09:10:02+01:00"
+    },
+    {
+      "id": "tech-shessions-presentacion-madrid-2027-01-19",
+      "name": "Tech SHEssions 2027: Evento de presentación del programa",
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-19",
+      "deadline": null,
+      "verified_at": "2026-12-07T09:10:03+01:00",
+      "location": "Utopicus Castellana, Sala Potencia, Madrid, España",
+      "mode": "presencial",
+      "organizer": "Tech SHEssions",
+      "official_url": "https://luma.com/bomhl6z0",
+      "scope": "espana",
+      "event_type": "jornada",
+      "language": null
     },
     {
       "id": "grace-hopper-celebration-india-2027",
@@ -465,6 +495,21 @@
       "event_type": "taller",
       "language": "fr",
       "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
+      "id": "ai-product-leadership-womentech-2027-02-04",
+      "name": "How to Move into AI Product Leadership: The Skills and Decisions Behind Real AI Products",
+      "start_date": "2027-02-04",
+      "end_date": "2027-02-04",
+      "deadline": null,
+      "verified_at": "2026-12-07T09:10:03+01:00",
+      "location": "Online",
+      "mode": "online",
+      "organizer": "WomenTech Network",
+      "official_url": "https://www.womentech.net/events/how-move-ai-product-leadership-skills-and-decisions-behind-real-ai-products",
+      "scope": "online",
+      "event_type": "jornada",
+      "language": null
     },
     {
       "id": "stem-for-girls-2027-uc3m",
@@ -900,6 +945,21 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
+      "id": "summit-women-tech-nc-tech-2027-09-29",
+      "name": "Summit for Women in Tech (Asheville)",
+      "start_date": "2027-09-29",
+      "end_date": "2027-09-30",
+      "deadline": null,
+      "verified_at": "2026-12-07T09:10:03+01:00",
+      "location": "Renaissance Asheville Downtown, Asheville, Carolina del Norte, Estados Unidos",
+      "mode": "presencial",
+      "organizer": "NC TECH",
+      "official_url": "https://www.nctech.org/events/event/2027/summit-women-tech.html",
+      "scope": "internacional",
+      "event_type": "congreso",
+      "language": null
     },
     {
       "id": "we27-swe-annual-conference",
