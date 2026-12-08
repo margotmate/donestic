@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T09:10:03+01:00",
+  "updated_at": "2026-12-08T09:10:01+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -60,36 +60,6 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-12-04T09:10:55+01:00"
-    },
-    {
-      "id": "pyladiescon-pyladies-2026-12-05",
-      "name": "PyLadiesCon 2026",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-07",
-      "deadline": null,
-      "location": "Online (múltiples zonas horarias)",
-      "mode": "online",
-      "organizer": "PyLadies",
-      "official_url": "https://2026.conference.pyladies.com/en/",
-      "scope": "online",
-      "event_type": "congreso",
-      "language": "multilingüe",
-      "verified_at": "2026-12-03T09:11:14+01:00"
-    },
-    {
-      "id": "n8n-automateher-barcelona-2026",
-      "name": "n8n Barcelona: AutomateHER Workshop",
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-07",
-      "deadline": null,
-      "location": "Itnig Coworking, Barcelona, Catalunya, España",
-      "mode": "presencial",
-      "organizer": "n8n Community Events y Itnig",
-      "official_url": "https://luma.com/n8n-hr4u",
-      "scope": "catalunya",
-      "event_type": "taller",
-      "language": "en",
-      "verified_at": "2026-11-16T09:10:00+01:00"
     },
     {
       "id": "rockit-women-technology-conference-2026",
@@ -497,6 +467,21 @@
       "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
+      "id": "foro-mujeres-ia-territorio-gecos-2027-01-29",
+      "name": "Foro Mujeres, IA y Territorio",
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "deadline": null,
+      "location": "Salón de Actos CEOE CEPYME, España (ciudad no indicada)",
+      "mode": "presencial",
+      "organizer": "GECOS, Universidad de Salamanca",
+      "official_url": "https://gecos.usal.es/foro-mujeres-ia-y-territorio/",
+      "scope": "espana",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-12-08T09:10:01+01:00"
+    },
+    {
       "id": "ai-product-leadership-womentech-2027-02-04",
       "name": "How to Move into AI Product Leadership: The Skills and Decisions Behind Real AI Products",
       "start_date": "2027-02-04",
@@ -810,6 +795,21 @@
       "event_type": "congreso",
       "language": null,
       "verified_at": "2026-12-04T09:10:55+01:00"
+    },
+    {
+      "id": "ii-jornada-mujeres-ciencia-tecnologia-sociedad-digital-entropia-2027",
+      "name": "II Jornada Internacional Mujeres en la Ciencia, Tecnología y Sociedad Digital",
+      "start_date": "2027-04-22",
+      "end_date": "2027-04-23",
+      "deadline": "2027-03-31",
+      "location": "Online (desde las 09:00, hora de Colombia, UTC-05:00)",
+      "mode": "online",
+      "organizer": "Centro de Investigación Entropía Educativa",
+      "official_url": "https://aletheia.entropiaeducativa.org/congreso/4/ii-jornada-internacional-mujeres-en-la-ciencia-tecnologia-y-sociedad-digital",
+      "scope": "online",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-12-08T09:10:01+01:00"
     },
     {
       "id": "wicys-virtual-conference-2027",
