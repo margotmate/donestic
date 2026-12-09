@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:10:01+01:00",
+  "updated_at": "2026-12-09T09:10:01+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -62,36 +62,6 @@
       "verified_at": "2026-12-04T09:10:55+01:00"
     },
     {
-      "id": "rockit-women-technology-conference-2026",
-      "name": "8th Annual Women in Technology Conference",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "deadline": null,
-      "location": "The Vista at Origin Park, Clarksville, Indiana, Estados Unidos",
-      "mode": "presencial",
-      "organizer": "RockIT Women",
-      "official_url": "https://rockitwomen.com/annual-conference-2026",
-      "scope": "internacional",
-      "event_type": "congreso",
-      "language": "en",
-      "verified_at": "2026-11-14T09:10:00+01:00"
-    },
-    {
-      "id": "witch-founders-club-2026-12-08",
-      "name": "The WiTCH Founders Club",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "deadline": null,
-      "location": "Online",
-      "mode": "online",
-      "organizer": "Women in Tech and Cyber Hub (WiTCH)",
-      "official_url": "https://luma.com/h0k79mya",
-      "scope": "online",
-      "event_type": "otro",
-      "language": "en",
-      "verified_at": "2026-11-17T09:10:00+01:00"
-    },
-    {
       "id": "own-your-influence-2026-womentech-network",
       "name": "Own Your Influence: Women Leading Technology, Transformation & Change",
       "start_date": "2026-12-10",
@@ -150,6 +120,21 @@
       "location": "AI Campus Barcelona, Barcelona, Catalunya, España",
       "organizer": "FemCoders Club, Vonage y AI Campus Barcelona",
       "official_url": "https://www.aicampus.barcelona/program/demo-day-construyendo-con-vonage-2026-12-11"
+    },
+    {
+      "id": "technovation-girls-presentacion-taller-san-sebastian-reyes-2026",
+      "name": "Presentación Technovation Girls y taller de programación",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "deadline": "2026-12-10",
+      "location": "Centro Joven Daniel Rodríguez, San Sebastián de los Reyes, Madrid, España",
+      "mode": "presencial",
+      "organizer": "Ayuntamiento de San Sebastián de los Reyes y Power to Code",
+      "official_url": "https://transparencia.ssreyes.org/documents/1678104/4726302/Technovation%2Bgirls%2B%281%29.pdf/3d484bb8-c87c-a7b3-cc78-a4e33fed0137",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-09T09:10:01+01:00"
     },
     {
       "id": "build-first-app-ai-women-in-code-2026-12-13",
