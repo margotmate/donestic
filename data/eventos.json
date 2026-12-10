@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:10:01+01:00",
+  "updated_at": "2026-12-10T09:10:01+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -14,21 +14,6 @@
       "scope": "espana",
       "event_type": "taller",
       "language": "es",
-      "verified_at": "2026-12-01T09:11:39+01:00"
-    },
-    {
-      "id": "digital-women-approved-grupo-2-instituto-mas-mujeres-2026",
-      "name": "Digital Women Approved: grupo 2",
-      "start_date": "2026-11-24",
-      "end_date": "2026-12-09",
-      "deadline": null,
-      "location": "Online (Catalunya; hora peninsular)",
-      "mode": "online",
-      "organizer": "Instituto Más Mujeres",
-      "official_url": "https://institutomasmujeres.com/ca/formacion-digital-women-approved/",
-      "scope": "catalunya",
-      "event_type": "taller",
-      "language": "ca",
       "verified_at": "2026-12-01T09:11:39+01:00"
     },
     {
@@ -62,6 +47,21 @@
       "verified_at": "2026-12-04T09:10:55+01:00"
     },
     {
+      "id": "escuela-feminismo-datos-unam-2026-12-08",
+      "name": "Escuela de Feminismo de Datos",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-11",
+      "deadline": "2026-10-30",
+      "location": "Instituto de Matemáticas, Ciudad Universitaria, Ciudad de México, México (09:00-19:00, UTC-06:00)",
+      "mode": "presencial",
+      "organizer": "Instituto de Matemáticas de la UNAM",
+      "official_url": "https://www.matem.unam.mx/actividades/banner-actividades-academicas/escuela-de-feminismo-de-datos",
+      "scope": "internacional",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-10T09:10:01+01:00"
+    },
+    {
       "id": "own-your-influence-2026-womentech-network",
       "name": "Own Your Influence: Women Leading Technology, Transformation & Change",
       "start_date": "2026-12-10",
@@ -90,6 +90,21 @@
       "event_type": "jornada",
       "language": null,
       "verified_at": "2026-11-25T09:11:47+01:00"
+    },
+    {
+      "id": "wids-quito-udla-2026-12-10",
+      "name": "WiDS Quito @UDLA",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "deadline": null,
+      "location": "UDLAPark, Quito, Ecuador (15:00, hora local)",
+      "mode": "presencial",
+      "organizer": "Universidad de Las Américas (UDLA)",
+      "official_url": "https://sitios.udla.edu.ec/eventos/wids/",
+      "scope": "internacional",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-12-10T09:10:01+01:00"
     },
     {
       "id": "women-techmakers-madrid-merge-generations-2026",
