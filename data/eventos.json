@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:10:01+01:00",
+  "updated_at": "2026-12-11T09:10:51+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -32,21 +32,6 @@
       "verified_at": "2026-12-04T09:10:55+01:00"
     },
     {
-      "id": "mujeres-cercania-talleres-virtuales-guanajuato-2026",
-      "name": "Mujeres en CercanIA: talleres virtuales de creación de imágenes y ciberseguridad",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-10",
-      "deadline": null,
-      "location": "Online (Guanajuato, México)",
-      "mode": "online",
-      "organizer": "Secretaría de las Mujeres e Instituto de Innovación, Ciencia y Emprendimiento para la Competitividad del Estado de Guanajuato",
-      "official_url": "https://boletines.guanajuato.gob.mx/2026/12/02/impulsa-gobierno-de-la-gente-autonomia-digital-de-las-mujeres-con-talleres-gratuitos-de-inteligencia-artificial/",
-      "scope": "online",
-      "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-12-04T09:10:55+01:00"
-    },
-    {
       "id": "escuela-feminismo-datos-unam-2026-12-08",
       "name": "Escuela de Feminismo de Datos",
       "start_date": "2026-12-08",
@@ -58,51 +43,6 @@
       "official_url": "https://www.matem.unam.mx/actividades/banner-actividades-academicas/escuela-de-feminismo-de-datos",
       "scope": "internacional",
       "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-12-10T09:10:01+01:00"
-    },
-    {
-      "id": "own-your-influence-2026-womentech-network",
-      "name": "Own Your Influence: Women Leading Technology, Transformation & Change",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "deadline": null,
-      "location": "Online",
-      "mode": "online",
-      "organizer": "EY y WomenTech Network",
-      "official_url": "https://www.womentech.net/events/own-your-influence-women-leading-technology-transformation-change",
-      "scope": "online",
-      "event_type": "otro",
-      "language": "en",
-      "verified_at": "2026-12-07T09:10:03+01:00"
-    },
-    {
-      "id": "presentacion-technovation-girls-usera-2026-power-to-code",
-      "name": "Presentación en Usera, Technovation Girls 2027",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "deadline": null,
-      "location": "Biblioteca Pública José Hierro, Usera, Madrid, España",
-      "mode": "presencial",
-      "organizer": "Power to code",
-      "official_url": "https://www.comunidad.madrid/actividades/2026/presentacion-usera-technovation-girls-2027",
-      "scope": "espana",
-      "event_type": "jornada",
-      "language": null,
-      "verified_at": "2026-11-25T09:11:47+01:00"
-    },
-    {
-      "id": "wids-quito-udla-2026-12-10",
-      "name": "WiDS Quito @UDLA",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "deadline": null,
-      "location": "UDLAPark, Quito, Ecuador (15:00, hora local)",
-      "mode": "presencial",
-      "organizer": "Universidad de Las Américas (UDLA)",
-      "official_url": "https://sitios.udla.edu.ec/eventos/wids/",
-      "scope": "internacional",
-      "event_type": "jornada",
       "language": null,
       "verified_at": "2026-12-10T09:10:01+01:00"
     },
@@ -690,6 +630,21 @@
       "event_type": "premio",
       "language": "en",
       "verified_at": "2026-11-14T09:10:00+01:00"
+    },
+    {
+      "id": "wscitech27-congreso-mujeres-ciencia-tecnologia-terrassa-2027",
+      "name": "5º Congreso Mujeres, Ciencia y Tecnología WSCITECH27",
+      "start_date": "2027-03-11",
+      "end_date": "2027-03-12",
+      "deadline": "2027-02-01",
+      "location": "Auditorio MNACTEC, Terrassa, Catalunya, España",
+      "mode": "presencial",
+      "organizer": "Ayuntamiento de Terrassa",
+      "official_url": "https://www.terrassa.cat/es/congresdones27",
+      "scope": "catalunya",
+      "event_type": "congreso",
+      "language": "ca",
+      "verified_at": "2026-12-11T09:10:51+01:00"
     },
     {
       "id": "dona-tech-labs-automatitzacio-2027-tecnocampus",
