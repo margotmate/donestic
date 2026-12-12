@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:10:51+01:00",
+  "updated_at": "2026-12-12T09:10:01+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -30,66 +30,6 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-12-04T09:10:55+01:00"
-    },
-    {
-      "id": "escuela-feminismo-datos-unam-2026-12-08",
-      "name": "Escuela de Feminismo de Datos",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-11",
-      "deadline": "2026-10-30",
-      "location": "Instituto de Matemáticas, Ciudad Universitaria, Ciudad de México, México (09:00-19:00, UTC-06:00)",
-      "mode": "presencial",
-      "organizer": "Instituto de Matemáticas de la UNAM",
-      "official_url": "https://www.matem.unam.mx/actividades/banner-actividades-academicas/escuela-de-feminismo-de-datos",
-      "scope": "internacional",
-      "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-12-10T09:10:01+01:00"
-    },
-    {
-      "id": "women-techmakers-madrid-merge-generations-2026",
-      "name": "Women Techmakers Madrid - Merge Generations",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "deadline": null,
-      "location": "ETSII, Universidad Politécnica de Madrid, Madrid, España",
-      "mode": "presencial",
-      "organizer": "Women Techmakers Madrid y Technovation Girls Madrid",
-      "official_url": "https://luma.com/nl5i4n2r",
-      "scope": "espana",
-      "event_type": "jornada",
-      "language": "es",
-      "verified_at": "2026-11-15T09:10:00+01:00"
-    },
-    {
-      "deadline": null,
-      "mode": "presencial",
-      "scope": "catalunya",
-      "event_type": "jornada",
-      "language": null,
-      "verified_at": "2026-12-05T09:11:25+01:00",
-      "id": "demo-day-construyendo-vonage-femcoders-2026-12-11",
-      "name": "Demo Day: Construyendo con Vonage",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "location": "AI Campus Barcelona, Barcelona, Catalunya, España",
-      "organizer": "FemCoders Club, Vonage y AI Campus Barcelona",
-      "official_url": "https://www.aicampus.barcelona/program/demo-day-construyendo-con-vonage-2026-12-11"
-    },
-    {
-      "id": "technovation-girls-presentacion-taller-san-sebastian-reyes-2026",
-      "name": "Presentación Technovation Girls y taller de programación",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "deadline": "2026-12-10",
-      "location": "Centro Joven Daniel Rodríguez, San Sebastián de los Reyes, Madrid, España",
-      "mode": "presencial",
-      "organizer": "Ayuntamiento de San Sebastián de los Reyes y Power to Code",
-      "official_url": "https://transparencia.ssreyes.org/documents/1678104/4726302/Technovation%2Bgirls%2B%281%29.pdf/3d484bb8-c87c-a7b3-cc78-a4e33fed0137",
-      "scope": "espana",
-      "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-12-09T09:10:01+01:00"
     },
     {
       "id": "build-first-app-ai-women-in-code-2026-12-13",
