@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:10:01+01:00",
+  "updated_at": "2026-12-13T09:10:01+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -332,6 +332,21 @@
       "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
+      "id": "womenhack-barcelona-2027-01-26",
+      "name": "WomenHack - Barcelona",
+      "start_date": "2027-01-26",
+      "end_date": "2027-01-26",
+      "deadline": null,
+      "location": "Barcelona, Catalunya, España (sede por confirmar)",
+      "mode": "presencial",
+      "organizer": "WomenHack",
+      "official_url": "https://womenhack.com/events/486640/",
+      "scope": "catalunya",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2026-12-13T09:10:01+01:00"
+    },
+    {
       "id": "boost-job-search-ai-women-in-code-2027-01-28",
       "name": "Boost Your Job Search with AI",
       "start_date": "2027-01-28",
@@ -647,6 +662,21 @@
       "verified_at": "2026-11-15T09:10:00+01:00"
     },
     {
+      "id": "womenhack-barcelona-2027-04-13",
+      "name": "WomenHack - Barcelona",
+      "start_date": "2027-04-13",
+      "end_date": "2027-04-13",
+      "deadline": null,
+      "location": "Barcelona, Catalunya, España (sede por confirmar)",
+      "mode": "presencial",
+      "organizer": "WomenHack",
+      "official_url": "https://womenhack.com/events/486063/",
+      "scope": "catalunya",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2026-12-13T09:10:01+01:00"
+    },
+    {
       "id": "one-tech-world-2027-wearetechwomen",
       "name": "One Tech World 2027",
       "start_date": "2027-04-15",
@@ -797,6 +827,21 @@
       "verified_at": "2026-11-20T09:10:02+01:00"
     },
     {
+      "id": "womenhack-barcelona-2027-06-08",
+      "name": "WomenHack - Barcelona",
+      "start_date": "2027-06-08",
+      "end_date": "2027-06-08",
+      "deadline": null,
+      "location": "Barcelona, Catalunya, España (sede por confirmar)",
+      "mode": "presencial",
+      "organizer": "WomenHack",
+      "official_url": "https://womenhack.com/events/486087/",
+      "scope": "catalunya",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2026-12-13T09:10:01+01:00"
+    },
+    {
       "id": "young-women-technology-conference-winnipeg-2027",
       "name": "Young Women in Technology Conference 2027",
       "start_date": "2027-06-09",
@@ -842,6 +887,21 @@
       "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
+      "id": "womenhack-barcelona-2027-08-10",
+      "name": "WomenHack - Barcelona",
+      "start_date": "2027-08-10",
+      "end_date": "2027-08-10",
+      "deadline": null,
+      "location": "Barcelona, Catalunya, España (sede por confirmar)",
+      "mode": "presencial",
+      "organizer": "WomenHack",
+      "official_url": "https://womenhack.com/events/486101/",
+      "scope": "catalunya",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2026-12-13T09:10:01+01:00"
+    },
+    {
       "id": "summit-women-tech-nc-tech-2027-09-29",
       "name": "Summit for Women in Tech (Asheville)",
       "start_date": "2027-09-29",
@@ -857,6 +917,21 @@
       "language": null
     },
     {
+      "id": "womenhack-barcelona-2027-10-12",
+      "name": "WomenHack - Barcelona",
+      "start_date": "2027-10-12",
+      "end_date": "2027-10-12",
+      "deadline": null,
+      "location": "Barcelona, Catalunya, España (sede por confirmar)",
+      "mode": "presencial",
+      "organizer": "WomenHack",
+      "official_url": "https://womenhack.com/events/486128/",
+      "scope": "catalunya",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2026-12-13T09:10:01+01:00"
+    },
+    {
       "id": "we27-swe-annual-conference",
       "name": "WE27 – Society of Women Engineers Annual Conference",
       "start_date": "2027-11-04",
@@ -870,6 +945,21 @@
       "event_type": "congreso",
       "language": "en",
       "verified_at": "2026-11-14T09:10:00+01:00"
+    },
+    {
+      "id": "womenhack-barcelona-2027-12-14",
+      "name": "WomenHack - Barcelona",
+      "start_date": "2027-12-14",
+      "end_date": "2027-12-14",
+      "deadline": null,
+      "location": "Barcelona, Catalunya, España (sede por confirmar)",
+      "mode": "presencial",
+      "organizer": "WomenHack",
+      "official_url": "https://womenhack.com/events/486156/",
+      "scope": "catalunya",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2026-12-13T09:10:01+01:00"
     }
   ]
 }
