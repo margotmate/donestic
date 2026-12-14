@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:10:01+01:00",
+  "updated_at": "2026-12-14T09:10:04+01:00",
   "events": [
     {
       "id": "mujeres-rurales-conectadas-uned-2026",
@@ -32,21 +32,6 @@
       "verified_at": "2026-12-04T09:10:55+01:00"
     },
     {
-      "id": "build-first-app-ai-women-in-code-2026-12-13",
-      "name": "Build Your First App with AI",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "deadline": null,
-      "location": "Online",
-      "mode": "online",
-      "organizer": "Women in Code",
-      "official_url": "https://luma.com/p2gml16j",
-      "scope": "online",
-      "event_type": "taller",
-      "language": "en",
-      "verified_at": "2026-11-29T09:10:01+01:00"
-    },
-    {
       "id": "mujer-ia-resultados-aprendizajes-2026-fundacion-santa-maria-la-real",
       "name": "La IA como herramienta de inclusión: Mujer IA comparte sus resultados y aprendizajes",
       "start_date": "2026-12-14",
@@ -77,21 +62,6 @@
       "official_url": "https://www.madrid.es/UnidadesDescentralizadas/IgualdadDeOportunidades/ContenidosBasicos/Actividades/EspaciosdeIgualdad/2026/programacionmeses/12.diciembre/CarmeChaconDiciembre2026.pdf"
     },
     {
-      "id": "leading-ethical-ai-data-governance-womentech-2026-12-16",
-      "name": "Leading With Ethical AI: Why Trust Starts With Data Governance",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "deadline": null,
-      "location": "Online",
-      "mode": "online",
-      "organizer": "WomenTech Network y Women AI Builders",
-      "official_url": "https://www.womentech.net/en-us/events/leading-ethical-ai-why-trust-starts-data-governance-0",
-      "scope": "online",
-      "event_type": "jornada",
-      "language": "en",
-      "verified_at": "2026-11-24T09:11:19+01:00"
-    },
-    {
       "deadline": null,
       "mode": "presencial",
       "scope": "espana",
@@ -105,6 +75,21 @@
       "location": "Espacio de Igualdad María de Maeztu, Madrid, España",
       "organizer": "Espacio de Igualdad María de Maeztu, Ayuntamiento de Madrid",
       "official_url": "https://www.madrid.es/UnidadesDescentralizadas/IgualdadDeOportunidades/ContenidosBasicos/Actividades/EspaciosdeIgualdad/2026/programacionmeses/12.diciembre/MariaDeMaeztuDiciembre2026.pdf"
+    },
+    {
+      "id": "leading-ethical-ai-data-governance-womentech-2026-12-16",
+      "name": "Leading With Ethical AI: Why Trust Starts With Data Governance",
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "deadline": null,
+      "location": "Online",
+      "mode": "online",
+      "organizer": "WomenTech Network y Women AI Builders",
+      "official_url": "https://www.womentech.net/en-us/events/leading-ethical-ai-why-trust-starts-data-governance-0",
+      "scope": "online",
+      "event_type": "jornada",
+      "language": "en",
+      "verified_at": "2026-11-24T09:11:19+01:00"
     },
     {
       "id": "clausura-axi-crea-tech-autonomas-igualdad-2026-12-17",
@@ -212,21 +197,6 @@
       "verified_at": "2026-11-30T09:10:01+01:00"
     },
     {
-      "id": "women-techeu-2-eic-open-call-2026-sploro",
-      "name": "Women TechEU 2 EIC – Open Call",
-      "start_date": "2026-06-01",
-      "end_date": "2027-07-08",
-      "deadline": "2027-01-14",
-      "location": "Online (Unión Europea y países asociados a Horizonte Europa)",
-      "mode": "online",
-      "organizer": "Consorcio Women TechEU 2 EIC, coordinado por Sploro",
-      "official_url": "https://womentecheurope.eu/active-calls/",
-      "scope": "internacional",
-      "event_type": "convocatoria",
-      "language": "en",
-      "verified_at": "2026-11-23T09:10:05+01:00"
-    },
-    {
       "id": "start-career-tech-women-in-code-2027-01-14",
       "name": "Start Your Career in Tech",
       "start_date": "2027-01-14",
@@ -240,6 +210,21 @@
       "event_type": "taller",
       "language": "fr",
       "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
+      "id": "women-techeu-2-eic-open-call-2026-sploro",
+      "name": "Women TechEU 2 EIC – Open Call",
+      "start_date": "2026-06-01",
+      "end_date": "2027-07-08",
+      "deadline": "2027-01-14",
+      "location": "Online (Unión Europea y países asociados a Horizonte Europa)",
+      "mode": "online",
+      "organizer": "Consorcio Women TechEU 2 EIC, coordinado por Sploro",
+      "official_url": "https://womentecheurope.eu/active-calls/",
+      "scope": "internacional",
+      "event_type": "convocatoria",
+      "language": "en",
+      "verified_at": "2026-11-23T09:10:05+01:00"
     },
     {
       "id": "margaret-awards-2027-jfd",
@@ -345,6 +330,21 @@
       "event_type": "otro",
       "language": null,
       "verified_at": "2026-12-13T09:10:01+01:00"
+    },
+    {
+      "id": "womantech-introduction-claude-code-xesca-alabart-2027-01-27",
+      "name": "WomanTech: Introduction to Claude Code by Xesca Alabart",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "deadline": null,
+      "location": "Doctoralia, Carrer de Josep Pla 2, Barcelona, Catalunya, España",
+      "mode": "presencial",
+      "organizer": "womanTech Barcelona",
+      "official_url": "https://www.meetup.com/es-es/woman-in-technogy-barcelona/events/hfwdcvykccbkc/",
+      "scope": "catalunya",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-14T09:10:04+01:00"
     },
     {
       "id": "boost-job-search-ai-women-in-code-2027-01-28",
@@ -572,21 +572,6 @@
       "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
-      "id": "empower-women-tech-awards-2027",
-      "name": "Empower Women in Tech Awards 2027",
-      "start_date": "2027-03-11",
-      "end_date": "2027-03-11",
-      "deadline": null,
-      "location": "Manchester, Reino Unido",
-      "mode": "presencial",
-      "organizer": "Empower Women in Tech",
-      "official_url": "https://www.empower-wit.com/wit-awards",
-      "scope": "internacional",
-      "event_type": "premio",
-      "language": "en",
-      "verified_at": "2026-11-14T09:10:00+01:00"
-    },
-    {
       "id": "wscitech27-congreso-mujeres-ciencia-tecnologia-terrassa-2027",
       "name": "5º Congreso Mujeres, Ciencia y Tecnología WSCITECH27",
       "start_date": "2027-03-11",
@@ -600,6 +585,21 @@
       "event_type": "congreso",
       "language": "ca",
       "verified_at": "2026-12-11T09:10:51+01:00"
+    },
+    {
+      "id": "empower-women-tech-awards-2027",
+      "name": "Empower Women in Tech Awards 2027",
+      "start_date": "2027-03-11",
+      "end_date": "2027-03-11",
+      "deadline": null,
+      "location": "Manchester, Reino Unido",
+      "mode": "presencial",
+      "organizer": "Empower Women in Tech",
+      "official_url": "https://www.empower-wit.com/wit-awards",
+      "scope": "internacional",
+      "event_type": "premio",
+      "language": "en",
+      "verified_at": "2026-11-14T09:10:00+01:00"
     },
     {
       "id": "dona-tech-labs-automatitzacio-2027-tecnocampus",
@@ -707,21 +707,6 @@
       "verified_at": "2026-11-15T09:10:00+01:00"
     },
     {
-      "id": "women-in-tech-malaga-conference-2027-04-22",
-      "name": "Women in Tech Málaga Conference 2027",
-      "start_date": "2027-04-22",
-      "end_date": "2027-04-22",
-      "deadline": "2026-12-31",
-      "location": "Málaga, España",
-      "mode": "presencial",
-      "organizer": "Women in Tech Málaga",
-      "official_url": "https://sessionize.com/women-in-tech-malaga-conference-2027/",
-      "scope": "espana",
-      "event_type": "congreso",
-      "language": null,
-      "verified_at": "2026-12-04T09:10:55+01:00"
-    },
-    {
       "id": "ii-jornada-mujeres-ciencia-tecnologia-sociedad-digital-entropia-2027",
       "name": "II Jornada Internacional Mujeres en la Ciencia, Tecnología y Sociedad Digital",
       "start_date": "2027-04-22",
@@ -735,6 +720,21 @@
       "event_type": "jornada",
       "language": null,
       "verified_at": "2026-12-08T09:10:01+01:00"
+    },
+    {
+      "id": "women-in-tech-malaga-conference-2027-04-22",
+      "name": "Women in Tech Málaga Conference 2027",
+      "start_date": "2027-04-22",
+      "end_date": "2027-04-22",
+      "deadline": "2026-12-31",
+      "location": "Málaga, España",
+      "mode": "presencial",
+      "organizer": "Women in Tech Málaga",
+      "official_url": "https://sessionize.com/women-in-tech-malaga-conference-2027/",
+      "scope": "espana",
+      "event_type": "congreso",
+      "language": null,
+      "verified_at": "2026-12-04T09:10:55+01:00"
     },
     {
       "id": "wicys-virtual-conference-2027",
