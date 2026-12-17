@@ -1,21 +1,6 @@
 {
-  "updated_at": "2026-12-16T09:11:02+01:00",
+  "updated_at": "2026-12-17T09:10:02+01:00",
   "events": [
-    {
-      "id": "mujeres-rurales-conectadas-uned-2026",
-      "name": "Ciclo formativo online Mujeres Rurales Conectadas",
-      "start_date": "2026-11-10",
-      "end_date": "2026-12-16",
-      "deadline": null,
-      "location": "Online (España; 18:30-20:00, hora peninsular)",
-      "mode": "online",
-      "organizer": "UNED, proyecto MujerRural-IAHu",
-      "official_url": "https://blogs.uned.es/mujerrural-iahu/talleres-y-jornadas/",
-      "scope": "espana",
-      "event_type": "taller",
-      "language": "es",
-      "verified_at": "2026-12-01T09:11:39+01:00"
-    },
     {
       "id": "ciclo-capacitacion-digital-elena-arnedo-madrid-2026",
       "name": "Ciclo de capacitación digital",
@@ -60,21 +45,6 @@
       "location": "Espacio de Igualdad María de Maeztu, Madrid, España",
       "organizer": "Espacio de Igualdad María de Maeztu, Ayuntamiento de Madrid",
       "official_url": "https://www.madrid.es/UnidadesDescentralizadas/IgualdadDeOportunidades/ContenidosBasicos/Actividades/EspaciosdeIgualdad/2026/programacionmeses/12.diciembre/MariaDeMaeztuDiciembre2026.pdf"
-    },
-    {
-      "id": "leading-ethical-ai-data-governance-womentech-2026-12-16",
-      "name": "Leading With Ethical AI: Why Trust Starts With Data Governance",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "deadline": null,
-      "location": "Online",
-      "mode": "online",
-      "organizer": "WomenTech Network y Women AI Builders",
-      "official_url": "https://www.womentech.net/en-us/events/leading-ethical-ai-why-trust-starts-data-governance-0",
-      "scope": "online",
-      "event_type": "jornada",
-      "language": "en",
-      "verified_at": "2026-11-24T09:11:19+01:00"
     },
     {
       "id": "clausura-axi-crea-tech-autonomas-igualdad-2026-12-17",
@@ -467,6 +437,21 @@
       "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
+      "id": "iii-congreso-mujeres-tecnologia-aepa-alicante-2027",
+      "name": "III Congreso Mujeres y Tecnología",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-19",
+      "deadline": null,
+      "location": "Auditorio de la Diputación de Alicante (ADDA), Alicante, España",
+      "mode": "presencial",
+      "organizer": "Asociación de Empresarias, Profesionales y Directivas de la Provincia de Alicante (AEPA)",
+      "official_url": "https://www.aepalicante.net/aepa-impulsara-la-innovacion-y-la-etica-en-el-uso-de-la-ia-en-el-iii-congreso-mujeres-y-tecnologia/",
+      "scope": "espana",
+      "event_type": "congreso",
+      "language": null,
+      "verified_at": "2026-12-17T09:10:02+01:00"
+    },
+    {
       "id": "women-in-tech-fest-sydney-2027",
       "name": "Women in Tech Fest 2027",
       "start_date": "2027-02-23",
@@ -510,6 +495,21 @@
       "event_type": "taller",
       "language": "fr",
       "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
+      "id": "hacer-hueco-ladies-that-ux-madrid-2027-02-25",
+      "name": "Hacer hueco - Ladies that UX",
+      "start_date": "2027-02-25",
+      "end_date": "2027-02-25",
+      "deadline": null,
+      "location": "La Nave Nodriza, Madrid, España (dirección por confirmar)",
+      "mode": "presencial",
+      "organizer": "La Nave Nodriza y Ladies that UX Madrid",
+      "official_url": "https://www.eventbrite.es/e/entradas-hacer-hueco-ladies-that-ux-2005531206827",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-17T09:10:02+01:00"
     },
     {
       "id": "ocwic-2027-ohio-celebration-women-computing",
