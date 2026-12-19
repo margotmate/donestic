@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:10:55+01:00",
+  "updated_at": "2026-12-19T09:10:01+01:00",
   "events": [
     {
       "id": "ciclo-capacitacion-digital-elena-arnedo-madrid-2026",
@@ -45,21 +45,6 @@
       "location": "Espacio de Igualdad María de Maeztu, Madrid, España",
       "organizer": "Espacio de Igualdad María de Maeztu, Ayuntamiento de Madrid",
       "official_url": "https://www.madrid.es/UnidadesDescentralizadas/IgualdadDeOportunidades/ContenidosBasicos/Actividades/EspaciosdeIgualdad/2026/programacionmeses/12.diciembre/MariaDeMaeztuDiciembre2026.pdf"
-    },
-    {
-      "id": "advent-cyber-ctf-equipo-yes-we-tech-2026-12-18",
-      "name": "Advent of Cyber: tu primer CTF en equipo",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "deadline": null,
-      "location": "Google Safety Engineering Center, Málaga, España",
-      "mode": "presencial",
-      "organizer": "Yes We Tech y Google GSEC Málaga",
-      "official_url": "https://www.yeswetech.org/eventos/advent-of-cyber-tu-primer-ctf-en-equipo/",
-      "scope": "espana",
-      "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-12-02T09:10:02+01:00"
     },
     {
       "deadline": null,
@@ -242,6 +227,36 @@
       "verified_at": "2026-12-18T09:10:55+01:00"
     },
     {
+      "deadline": null,
+      "mode": "presencial",
+      "scope": "internacional",
+      "language": null,
+      "verified_at": "2026-12-19T09:10:01+01:00",
+      "id": "salesforce-women-tech-london-2027-01-21",
+      "name": "London Salesforce Women in Tech January 2027 at Computer Futures",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "location": "Computer Futures, 8 Bishopsgate, Londres, Reino Unido",
+      "organizer": "Salesforce Women in Tech Group, London",
+      "official_url": "https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-women-in-tech-group-london-united-kingdom-presents-london-salesforce-women-in-tech-january-2027-at-computer-futures/",
+      "event_type": "otro"
+    },
+    {
+      "deadline": null,
+      "mode": "presencial",
+      "scope": "internacional",
+      "language": null,
+      "verified_at": "2026-12-19T09:10:01+01:00",
+      "id": "technova-6-waterloo-2027-01-22",
+      "name": "TechNova 6",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-24",
+      "location": "Pearl Sullivan Engineering Building, University of Waterloo, Waterloo, Ontario, Canadá",
+      "organizer": "TechNova",
+      "official_url": "https://itstechnova.org/",
+      "event_type": "hackaton"
+    },
+    {
       "id": "tech-intersections-2027-oakland",
       "name": "Tech Intersections 2027",
       "start_date": "2027-01-23",
@@ -302,6 +317,21 @@
       "verified_at": "2026-12-13T09:10:01+01:00"
     },
     {
+      "deadline": null,
+      "mode": "presencial",
+      "scope": "internacional",
+      "language": null,
+      "verified_at": "2026-12-19T09:10:01+01:00",
+      "id": "women-in-tech-luncheon-acumatica-summit-2027",
+      "name": "Women in Tech Luncheon at Acumatica Summit 2027",
+      "start_date": "2027-01-26",
+      "end_date": "2027-01-26",
+      "location": "Seattle Convention Center, Summit Building, Seattle, Estados Unidos",
+      "organizer": "Acumatica",
+      "official_url": "https://www.acumatica.com/blog/celebrating-10th-annual-women-in-tech-luncheon-summit-2027/",
+      "event_type": "otro"
+    },
+    {
       "id": "womantech-introduction-claude-code-xesca-alabart-2027-01-27",
       "name": "WomanTech: Introduction to Claude Code by Xesca Alabart",
       "start_date": "2027-01-27",
@@ -330,6 +360,36 @@
       "event_type": "taller",
       "language": "fr",
       "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
+      "deadline": null,
+      "mode": "presencial",
+      "scope": "internacional",
+      "language": null,
+      "verified_at": "2026-12-19T09:10:01+01:00",
+      "id": "navigating-path-leadership-womentech-dubai-2027-01-28",
+      "name": "Navigating the Path to Leadership",
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "location": "Dubái, Emiratos Árabes Unidos",
+      "organizer": "WomenTech Network y EY",
+      "official_url": "https://www.womentech.net/events/navigating-path-leadership",
+      "event_type": "jornada"
+    },
+    {
+      "deadline": null,
+      "mode": "presencial",
+      "scope": "internacional",
+      "language": null,
+      "verified_at": "2026-12-19T09:10:01+01:00",
+      "id": "austin-women-technology-whos-hiring-2027-01-28",
+      "name": "AWT's January Event: Who's Austin Hiring 2027",
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "location": "Austin Energy, 4815 Mueller Blvd, Austin, Texas, Estados Unidos",
+      "organizer": "Austin Women in Technology",
+      "official_url": "https://austinwomenintechnology.org/event-6949495",
+      "event_type": "otro"
     },
     {
       "id": "foro-mujeres-ia-territorio-gecos-2027-01-29",
