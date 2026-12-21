@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:10:01+01:00",
+  "updated_at": "2026-12-21T09:10:03+01:00",
   "events": [
     {
       "id": "ciclo-capacitacion-digital-elena-arnedo-madrid-2026",
@@ -120,6 +120,21 @@
       "scope": "online",
       "event_type": "jornada",
       "language": null
+    },
+    {
+      "id": "women-engineering-hackathon-noobsync-2027",
+      "name": "Women in Engineering Hackathon",
+      "start_date": "2027-01-11",
+      "end_date": "2027-02-26",
+      "deadline": "2027-01-10",
+      "location": "Online (cierre de inscripción a las 23:59, hora de India, UTC+05:30)",
+      "mode": "online",
+      "organizer": "NoobSync Innovations y CoEdge Cloud",
+      "official_url": "https://innovate.noobsync.com/events/women-in-engineering-hackathon",
+      "scope": "online",
+      "event_type": "hackaton",
+      "language": null,
+      "verified_at": "2026-12-21T09:10:03+01:00"
     },
     {
       "id": "women-techeu-sixth-infoday-2027-01-12",
@@ -465,6 +480,21 @@
       "event_type": "otro",
       "language": "es",
       "verified_at": "2026-11-14T09:10:00+01:00"
+    },
+    {
+      "id": "innovateher-purdue-2027",
+      "name": "InnovateHer 2027",
+      "start_date": "2027-02-13",
+      "end_date": "2027-02-14",
+      "deadline": "2026-12-20",
+      "location": "Purdue University, West Lafayette, Indiana, Estados Unidos",
+      "mode": "presencial",
+      "organizer": "InnovateHer",
+      "official_url": "https://innovateherhacks.org/",
+      "scope": "internacional",
+      "event_type": "hackaton",
+      "language": null,
+      "verified_at": "2026-12-21T09:10:03+01:00"
     },
     {
       "id": "women-tech-software-development-2027-skillingsa",
