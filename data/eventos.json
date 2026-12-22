@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:10:03+01:00",
+  "updated_at": "2026-12-22T09:11:05+01:00",
   "events": [
     {
       "id": "ciclo-capacitacion-digital-elena-arnedo-madrid-2026",
@@ -23,21 +23,6 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-12-05T09:11:25+01:00",
-      "id": "taller-digital-canva-carme-chacon-2026-12-14",
-      "name": "Taller digital CANVA",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-21",
-      "location": "Espacio de Igualdad Carme Chacón, Madrid, España",
-      "organizer": "Espacio de Igualdad Carme Chacón, Ayuntamiento de Madrid",
-      "official_url": "https://www.madrid.es/UnidadesDescentralizadas/IgualdadDeOportunidades/ContenidosBasicos/Actividades/EspaciosdeIgualdad/2026/programacionmeses/12.diciembre/CarmeChaconDiciembre2026.pdf"
-    },
-    {
-      "deadline": null,
-      "mode": "presencial",
-      "scope": "espana",
-      "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-12-05T09:11:25+01:00",
       "id": "acercandonos-ia-maria-maeztu-2026-12-16",
       "name": "Acercándonos a la IA",
       "start_date": "2026-12-16",
@@ -45,21 +30,6 @@
       "location": "Espacio de Igualdad María de Maeztu, Madrid, España",
       "organizer": "Espacio de Igualdad María de Maeztu, Ayuntamiento de Madrid",
       "official_url": "https://www.madrid.es/UnidadesDescentralizadas/IgualdadDeOportunidades/ContenidosBasicos/Actividades/EspaciosdeIgualdad/2026/programacionmeses/12.diciembre/MariaDeMaeztuDiciembre2026.pdf"
-    },
-    {
-      "deadline": null,
-      "mode": "presencial",
-      "scope": "espana",
-      "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-12-05T09:11:25+01:00",
-      "id": "certificado-digital-clara-campoamor-2026-12-21",
-      "name": "Consigue tu certificado digital",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "location": "Espacio de Igualdad Clara Campoamor, Villaverde, Madrid, España",
-      "organizer": "Espacio de Igualdad Clara Campoamor, Ayuntamiento de Madrid",
-      "official_url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Igualdad-y-diversidad/Espacios-de-Igualdad/Actividades-de-los-Espacios-de-Igualdad/Consigue-tu-certificado-digital/?vgnextchannel=02d2eda461eaa710VgnVCM2000001f4a900aRCRD&vgnextfmt=default&vgnextoid=7ca4e1bfcf032a10VgnVCM100000891ecb1aRCRD"
     },
     {
       "id": "clave-pin-certificado-digital-maria-moliner-2026-12-28",
