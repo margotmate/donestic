@@ -1,21 +1,6 @@
 {
-  "updated_at": "2026-12-22T09:11:05+01:00",
+  "updated_at": "2026-12-23T09:11:13+01:00",
   "events": [
-    {
-      "id": "ciclo-capacitacion-digital-elena-arnedo-madrid-2026",
-      "name": "Ciclo de capacitación digital",
-      "start_date": "2026-11-24",
-      "end_date": "2026-12-22",
-      "deadline": null,
-      "location": "Espacio de Igualdad Elena Arnedo Soriano, Madrid, España",
-      "mode": "presencial",
-      "organizer": "Espacio de Igualdad Elena Arnedo Soriano, Ayuntamiento de Madrid",
-      "official_url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Carabanchel/Ciclo-de-capacitacion-digital/?vgnextchannel=a48aca5d5fb96010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=63e50a5e01391910VgnVCM1000001d4a900aRCRD",
-      "scope": "espana",
-      "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-12-04T09:10:55+01:00"
-    },
     {
       "deadline": null,
       "mode": "presencial",
@@ -122,21 +107,6 @@
       "verified_at": "2026-11-30T09:10:01+01:00"
     },
     {
-      "id": "women-techeu-2-eic-open-call-2026-sploro",
-      "name": "Women TechEU 2 EIC – Open Call",
-      "start_date": "2026-06-01",
-      "end_date": "2027-07-08",
-      "deadline": "2027-01-14",
-      "location": "Online (Unión Europea y países asociados a Horizonte Europa)",
-      "mode": "online",
-      "organizer": "Consorcio Women TechEU 2 EIC, coordinado por Sploro",
-      "official_url": "https://womentecheurope.eu/active-calls/",
-      "scope": "internacional",
-      "event_type": "convocatoria",
-      "language": "en",
-      "verified_at": "2026-11-23T09:10:05+01:00"
-    },
-    {
       "id": "start-career-tech-women-in-code-2027-01-14",
       "name": "Start Your Career in Tech",
       "start_date": "2027-01-14",
@@ -150,6 +120,21 @@
       "event_type": "taller",
       "language": "fr",
       "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
+      "id": "women-techeu-2-eic-open-call-2026-sploro",
+      "name": "Women TechEU 2 EIC – Open Call",
+      "start_date": "2026-06-01",
+      "end_date": "2027-07-08",
+      "deadline": "2027-01-14",
+      "location": "Online (Unión Europea y países asociados a Horizonte Europa)",
+      "mode": "online",
+      "organizer": "Consorcio Women TechEU 2 EIC, coordinado por Sploro",
+      "official_url": "https://womentecheurope.eu/active-calls/",
+      "scope": "internacional",
+      "event_type": "convocatoria",
+      "language": "en",
+      "verified_at": "2026-11-23T09:10:05+01:00"
     },
     {
       "id": "margaret-awards-2027-jfd",
@@ -227,6 +212,21 @@
       "event_type": "otro"
     },
     {
+      "id": "iniciacio-informatica-ii-omnia-verdum-2027-01-22",
+      "name": "Iniciació a la informàtica II",
+      "start_date": "2027-01-22",
+      "end_date": "2027-03-19",
+      "deadline": null,
+      "location": "Carrer Luz Casanova 8, Barcelona, Catalunya, España",
+      "mode": "presencial",
+      "organizer": "Punt Òmnia Casal Cívic Barcelona - Verdum - Fundació Pare Manel",
+      "official_url": "https://xarxaomnia.gencat.cat/activitat/iniciacio-la-informatica-ii-0",
+      "scope": "catalunya",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-23T09:11:13+01:00"
+    },
+    {
       "deadline": null,
       "mode": "presencial",
       "scope": "internacional",
@@ -287,21 +287,6 @@
       "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
-      "id": "womenhack-barcelona-2027-01-26",
-      "name": "WomenHack - Barcelona",
-      "start_date": "2027-01-26",
-      "end_date": "2027-01-26",
-      "deadline": null,
-      "location": "Barcelona, Catalunya, España (sede por confirmar)",
-      "mode": "presencial",
-      "organizer": "WomenHack",
-      "official_url": "https://womenhack.com/events/486640/",
-      "scope": "catalunya",
-      "event_type": "otro",
-      "language": null,
-      "verified_at": "2026-12-13T09:10:01+01:00"
-    },
-    {
       "deadline": null,
       "mode": "presencial",
       "scope": "internacional",
@@ -317,6 +302,21 @@
       "event_type": "otro"
     },
     {
+      "id": "womenhack-barcelona-2027-01-26",
+      "name": "WomenHack - Barcelona",
+      "start_date": "2027-01-26",
+      "end_date": "2027-01-26",
+      "deadline": null,
+      "location": "Barcelona, Catalunya, España (sede por confirmar)",
+      "mode": "presencial",
+      "organizer": "WomenHack",
+      "official_url": "https://womenhack.com/events/486640/",
+      "scope": "catalunya",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2026-12-13T09:10:01+01:00"
+    },
+    {
       "id": "womantech-introduction-claude-code-xesca-alabart-2027-01-27",
       "name": "WomanTech: Introduction to Claude Code by Xesca Alabart",
       "start_date": "2027-01-27",
@@ -330,6 +330,21 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-12-14T09:10:04+01:00"
+    },
+    {
+      "deadline": null,
+      "mode": "presencial",
+      "scope": "internacional",
+      "language": null,
+      "verified_at": "2026-12-19T09:10:01+01:00",
+      "id": "austin-women-technology-whos-hiring-2027-01-28",
+      "name": "AWT's January Event: Who's Austin Hiring 2027",
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "location": "Austin Energy, 4815 Mueller Blvd, Austin, Texas, Estados Unidos",
+      "organizer": "Austin Women in Technology",
+      "official_url": "https://austinwomenintechnology.org/event-6949495",
+      "event_type": "otro"
     },
     {
       "id": "boost-job-search-ai-women-in-code-2027-01-28",
@@ -362,21 +377,6 @@
       "event_type": "jornada"
     },
     {
-      "deadline": null,
-      "mode": "presencial",
-      "scope": "internacional",
-      "language": null,
-      "verified_at": "2026-12-19T09:10:01+01:00",
-      "id": "austin-women-technology-whos-hiring-2027-01-28",
-      "name": "AWT's January Event: Who's Austin Hiring 2027",
-      "start_date": "2027-01-28",
-      "end_date": "2027-01-28",
-      "location": "Austin Energy, 4815 Mueller Blvd, Austin, Texas, Estados Unidos",
-      "organizer": "Austin Women in Technology",
-      "official_url": "https://austinwomenintechnology.org/event-6949495",
-      "event_type": "otro"
-    },
-    {
       "id": "foro-mujeres-ia-territorio-gecos-2027-01-29",
       "name": "Foro Mujeres, IA y Territorio",
       "start_date": "2027-01-29",
@@ -390,6 +390,21 @@
       "event_type": "jornada",
       "language": null,
       "verified_at": "2026-12-08T09:10:01+01:00"
+    },
+    {
+      "id": "villanova-university-women-in-tech-2027-01-30",
+      "name": "Villanova University Women in Tech",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "deadline": null,
+      "location": "The Inn at Villanova, Villanova, Pensilvania, Estados Unidos",
+      "mode": "presencial",
+      "organizer": "Villanova University Women in Tech",
+      "official_url": "https://connections.villanova.edu/events/2027/01/30/villanova-university-women-in-tech/",
+      "scope": "internacional",
+      "event_type": "congreso",
+      "language": null,
+      "verified_at": "2026-12-23T09:11:13+01:00"
     },
     {
       "id": "ai-product-leadership-womentech-2027-02-04",
@@ -497,21 +512,6 @@
       "verified_at": "2026-11-28T09:11:06+01:00"
     },
     {
-      "id": "iv-encuentro-nina-mujer-ciencia-2027-fundacion-conecta",
-      "name": "IV Encuentro de la Niña y la Mujer en la Ciencia: inspirando a las futuras científicas e ingenieras",
-      "start_date": "2027-02-19",
-      "end_date": "2027-02-19",
-      "deadline": null,
-      "location": "La Nave, Madrid, España",
-      "mode": "presencial",
-      "organizer": "Fundación Conecta",
-      "official_url": "https://lanavemadrid.com/event/iv-encuentro-de-la-nina-y-la-mujer-en-la-ciencia-inspirando-a-las-futuras-cientificas-e-ingenieras/",
-      "scope": "espana",
-      "event_type": "jornada",
-      "language": null,
-      "verified_at": "2026-11-29T09:10:01+01:00"
-    },
-    {
       "id": "iii-congreso-mujeres-tecnologia-aepa-alicante-2027",
       "name": "III Congreso Mujeres y Tecnología",
       "start_date": "2027-02-19",
@@ -525,6 +525,21 @@
       "event_type": "congreso",
       "language": null,
       "verified_at": "2026-12-17T09:10:02+01:00"
+    },
+    {
+      "id": "iv-encuentro-nina-mujer-ciencia-2027-fundacion-conecta",
+      "name": "IV Encuentro de la Niña y la Mujer en la Ciencia: inspirando a las futuras científicas e ingenieras",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-19",
+      "deadline": null,
+      "location": "La Nave, Madrid, España",
+      "mode": "presencial",
+      "organizer": "Fundación Conecta",
+      "official_url": "https://lanavemadrid.com/event/iv-encuentro-de-la-nina-y-la-mujer-en-la-ciencia-inspirando-a-las-futuras-cientificas-e-ingenieras/",
+      "scope": "espana",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
       "id": "women-in-tech-fest-sydney-2027",
