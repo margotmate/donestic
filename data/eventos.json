@@ -1,21 +1,6 @@
 {
-  "updated_at": "2026-12-23T09:11:13+01:00",
+  "updated_at": "2026-12-24T09:11:05+01:00",
   "events": [
-    {
-      "deadline": null,
-      "mode": "presencial",
-      "scope": "espana",
-      "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-12-05T09:11:25+01:00",
-      "id": "acercandonos-ia-maria-maeztu-2026-12-16",
-      "name": "Acercándonos a la IA",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-23",
-      "location": "Espacio de Igualdad María de Maeztu, Madrid, España",
-      "organizer": "Espacio de Igualdad María de Maeztu, Ayuntamiento de Madrid",
-      "official_url": "https://www.madrid.es/UnidadesDescentralizadas/IgualdadDeOportunidades/ContenidosBasicos/Actividades/EspaciosdeIgualdad/2026/programacionmeses/12.diciembre/MariaDeMaeztuDiciembre2026.pdf"
-    },
     {
       "id": "clave-pin-certificado-digital-maria-moliner-2026-12-28",
       "name": "Cl@ve PIN y certificado digital",
@@ -107,21 +92,6 @@
       "verified_at": "2026-11-30T09:10:01+01:00"
     },
     {
-      "id": "start-career-tech-women-in-code-2027-01-14",
-      "name": "Start Your Career in Tech",
-      "start_date": "2027-01-14",
-      "end_date": "2027-01-14",
-      "deadline": null,
-      "location": "Online",
-      "mode": "online",
-      "organizer": "Women in Code",
-      "official_url": "https://luma.com/avxbto69",
-      "scope": "online",
-      "event_type": "taller",
-      "language": "fr",
-      "verified_at": "2026-11-29T09:10:01+01:00"
-    },
-    {
       "id": "women-techeu-2-eic-open-call-2026-sploro",
       "name": "Women TechEU 2 EIC – Open Call",
       "start_date": "2026-06-01",
@@ -135,6 +105,21 @@
       "event_type": "convocatoria",
       "language": "en",
       "verified_at": "2026-11-23T09:10:05+01:00"
+    },
+    {
+      "id": "start-career-tech-women-in-code-2027-01-14",
+      "name": "Start Your Career in Tech",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "deadline": null,
+      "location": "Online",
+      "mode": "online",
+      "organizer": "Women in Code",
+      "official_url": "https://luma.com/avxbto69",
+      "scope": "online",
+      "event_type": "taller",
+      "language": "fr",
+      "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
       "id": "margaret-awards-2027-jfd",
@@ -165,6 +150,21 @@
       "scope": "espana",
       "event_type": "jornada",
       "language": null
+    },
+    {
+      "id": "ciclo-capacitacion-digital-elena-arnedo-madrid-2027-01-19",
+      "name": "Ciclo de capacitación digital",
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-26",
+      "deadline": null,
+      "location": "Espacio de Igualdad Elena Arnedo Soriano, calle Arregui y Aruej 31, Madrid, España",
+      "mode": "presencial",
+      "organizer": "Espacio de Igualdad Elena Arnedo Soriano, Ayuntamiento de Madrid",
+      "official_url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Igualdad-y-diversidad/Direcciones-y-telefonos/Ciclo-de-capacitacion-digital/?vgnextchannel=ab79aaa26f535510VgnVCM1000008a4a900aRCRD&vgnextfmt=default&vgnextoid=63e50a5e01391910VgnVCM1000001d4a900aRCRD",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-24T09:11:05+01:00"
     },
     {
       "id": "grace-hopper-celebration-india-2027",
@@ -210,6 +210,21 @@
       "organizer": "Salesforce Women in Tech Group, London",
       "official_url": "https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-women-in-tech-group-london-united-kingdom-presents-london-salesforce-women-in-tech-january-2027-at-computer-futures/",
       "event_type": "otro"
+    },
+    {
+      "id": "ds23-women-in-tech-digital-somerset-2027-01-21",
+      "name": "DS23 – Women in Tech 2027",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "deadline": null,
+      "location": "Firepool Centre for Digital Innovation, Taunton, Reino Unido",
+      "mode": "presencial",
+      "organizer": "Digital Somerset",
+      "official_url": "https://digitalsomerset.com/events-and-training/ds23-women-in-tech-2027",
+      "scope": "internacional",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-12-24T09:11:05+01:00"
     },
     {
       "id": "iniciacio-informatica-ii-omnia-verdum-2027-01-22",
@@ -330,6 +345,21 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-12-14T09:10:04+01:00"
+    },
+    {
+      "id": "careers-in-tech-stories-possibilities-womentech-2027-01-27",
+      "name": "Careers in Tech: Stories and Possibilities",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "deadline": null,
+      "location": "Cracovia, Polonia",
+      "mode": "presencial",
+      "organizer": "WomenTech Network y Autodesk",
+      "official_url": "https://www.womentech.net/events/careers-in-tech-stories-and-possibilities",
+      "scope": "internacional",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-12-24T09:11:05+01:00"
     },
     {
       "deadline": null,
