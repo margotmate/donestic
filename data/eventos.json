@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:11:05+01:00",
+  "updated_at": "2026-12-25T09:10:53+01:00",
   "events": [
     {
       "id": "clave-pin-certificado-digital-maria-moliner-2026-12-28",
@@ -570,6 +570,21 @@
       "event_type": "jornada",
       "language": null,
       "verified_at": "2026-11-29T09:10:01+01:00"
+    },
+    {
+      "id": "mas-mujeres-en-ia-ie-google-2027-02-19",
+      "name": "Más Mujeres en IA",
+      "start_date": "2027-02-19",
+      "end_date": null,
+      "deadline": null,
+      "location": "Madrid, España",
+      "mode": "presencial",
+      "organizer": "IE University y Google",
+      "official_url": "https://www.ie.edu/es/universidad/noticias-eventos/noticias/ie-university-google-presentan-programa-mas-mujeres-ia-formar-profesionales-ia-agentica/",
+      "scope": "espana",
+      "event_type": "taller",
+      "language": null,
+      "verified_at": "2026-12-25T09:10:53+01:00"
     },
     {
       "id": "women-in-tech-fest-sydney-2027",
