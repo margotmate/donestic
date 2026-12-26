@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:10:53+01:00",
+  "updated_at": "2026-12-26T09:10:43+01:00",
   "events": [
     {
       "id": "clave-pin-certificado-digital-maria-moliner-2026-12-28",
@@ -167,6 +167,21 @@
       "verified_at": "2026-12-24T09:11:05+01:00"
     },
     {
+      "deadline": null,
+      "language": null,
+      "verified_at": "2026-12-26T09:10:43+01:00",
+      "id": "gtia-global-women-tech-office-hours-2027-01-19",
+      "name": "GTIA North America Global Women in Tech | Office Hours",
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-19",
+      "location": "Online (11:00, hora central de Estados Unidos)",
+      "mode": "online",
+      "organizer": "GTIA",
+      "official_url": "https://gtia.org/gtia-north-america-global-women-in-tech-office-hours",
+      "scope": "online",
+      "event_type": "otro"
+    },
+    {
       "id": "grace-hopper-celebration-india-2027",
       "name": "Grace Hopper Celebration India 2027",
       "start_date": "2027-01-20",
@@ -225,6 +240,21 @@
       "event_type": "jornada",
       "language": null,
       "verified_at": "2026-12-24T09:11:05+01:00"
+    },
+    {
+      "deadline": null,
+      "language": null,
+      "verified_at": "2026-12-26T09:10:43+01:00",
+      "id": "gtia-welcome-global-women-tech-2027-01-21",
+      "name": "GTIA Welcome to Global Women in Tech (GWIT): Quarterly New Member Onboarding 2027",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "location": "Online (12:30, hora central de Estados Unidos)",
+      "mode": "online",
+      "organizer": "GTIA",
+      "official_url": "https://gtia.org/welcome-to-global-women-in-tech-gwit-2027",
+      "scope": "online",
+      "event_type": "otro"
     },
     {
       "id": "iniciacio-informatica-ii-omnia-verdum-2027-01-22",
@@ -330,6 +360,21 @@
       "event_type": "otro",
       "language": null,
       "verified_at": "2026-12-13T09:10:01+01:00"
+    },
+    {
+      "deadline": null,
+      "language": null,
+      "verified_at": "2026-12-26T09:10:43+01:00",
+      "id": "women-tech-boston-outgeek-2027-01-26",
+      "name": "Women in Tech 2027 - Boston Team Ticket",
+      "start_date": "2027-01-26",
+      "end_date": "2027-01-26",
+      "location": "Venture Lane, Boston, Massachusetts, Estados Unidos",
+      "mode": "presencial",
+      "organizer": "OutGeek Events - Teams",
+      "official_url": "https://www.eventbrite.com/e/women-in-tech-2027-boston-team-ticket-tickets-1983113172884",
+      "scope": "internacional",
+      "event_type": "otro"
     },
     {
       "id": "womantech-introduction-claude-code-xesca-alabart-2027-01-27",
