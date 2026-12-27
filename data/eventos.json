@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:10:43+01:00",
+  "updated_at": "2026-12-27T09:10:57+01:00",
   "events": [
     {
       "id": "clave-pin-certificado-digital-maria-moliner-2026-12-28",
@@ -452,6 +452,21 @@
       "event_type": "jornada"
     },
     {
+      "id": "women-tech-nyc-outgeek-2027-01-28",
+      "name": "Women in Tech 2027 - NYC Employer Ticket",
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "deadline": null,
+      "location": "100 Sutton Street, Brooklyn, Nueva York, Estados Unidos (sede sujeta a confirmación)",
+      "mode": "presencial",
+      "organizer": "OutGeek Events - Teams",
+      "official_url": "https://www.eventbrite.com/e/women-in-tech-2027-nyc-employer-ticket-tickets-1991586739550",
+      "scope": "internacional",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2026-12-27T09:10:57+01:00"
+    },
+    {
       "id": "foro-mujeres-ia-territorio-gecos-2027-01-29",
       "name": "Foro Mujeres, IA y Territorio",
       "start_date": "2027-01-29",
@@ -630,6 +645,21 @@
       "event_type": "taller",
       "language": null,
       "verified_at": "2026-12-25T09:10:53+01:00"
+    },
+    {
+      "id": "tech-100-women-to-watch-bright-network-2027-02-19",
+      "name": "The Tech 100: Women to Watch",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-19",
+      "deadline": "2027-02-13",
+      "location": "Cavendish Venues, 1 Basinghall Avenue, Londres, Reino Unido",
+      "mode": "presencial",
+      "organizer": "Bright Network",
+      "official_url": "https://www.brightnetwork.co.uk/bright-network-events/the-tech-100-women-to-watch",
+      "scope": "internacional",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-12-27T09:10:57+01:00"
     },
     {
       "id": "women-in-tech-fest-sydney-2027",
