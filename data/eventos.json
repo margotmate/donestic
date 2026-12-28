@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:10:57+01:00",
+  "updated_at": "2026-12-28T09:10:04+01:00",
   "events": [
     {
       "id": "clave-pin-certificado-digital-maria-moliner-2026-12-28",
@@ -735,6 +735,21 @@
       "event_type": "congreso",
       "language": null,
       "verified_at": "2026-11-28T09:11:06+01:00"
+    },
+    {
+      "id": "wichacks-2027-women-computing-rit",
+      "name": "WiCHacks 2027",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-28",
+      "deadline": null,
+      "location": "Rochester Institute of Technology, Rochester, Nueva York, Estados Unidos",
+      "mode": "presencial",
+      "organizer": "Women in Computing, Rochester Institute of Technology",
+      "official_url": "https://wichacks.io/",
+      "scope": "internacional",
+      "event_type": "hackaton",
+      "language": null,
+      "verified_at": "2026-12-28T09:10:04+01:00"
     },
     {
       "id": "catalonia-femhack-2027-mwcapital",
