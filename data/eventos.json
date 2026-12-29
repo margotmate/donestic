@@ -1,21 +1,6 @@
 {
-  "updated_at": "2026-12-28T09:10:04+01:00",
+  "updated_at": "2026-12-29T09:11:12+01:00",
   "events": [
-    {
-      "id": "clave-pin-certificado-digital-maria-moliner-2026-12-28",
-      "name": "Cl@ve PIN y certificado digital",
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
-      "deadline": null,
-      "location": "Espacio de Igualdad María Moliner, Villa de Vallecas, Madrid, España",
-      "mode": "presencial",
-      "organizer": "Espacio de Igualdad María Moliner, Ayuntamiento de Madrid",
-      "official_url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Igualdad-y-diversidad/Actividades-y-eventos/Cl-ve-PIN-y-certificado-digital/?vgnextchannel=0739aaa26f535510VgnVCM1000008a4a900aRCRD&vgnextfmt=default&vgnextoid=7cf70a9f709e8710VgnVCM2000001f4a900aRCRD",
-      "scope": "espana",
-      "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-12-06T09:10:01+01:00"
-    },
     {
       "id": "ia-servicio-ocio-clara-campoamor-2026-12-29",
       "name": "La IA al servicio de mi ocio",
@@ -467,6 +452,21 @@
       "verified_at": "2026-12-27T09:10:57+01:00"
     },
     {
+      "id": "presentacio-tecnogirl-7-mataro-2027-01-28",
+      "name": "Presentació de la 7a edició del Projecte TecnoGirl",
+      "start_date": "2027-01-28",
+      "end_date": "2027-01-28",
+      "deadline": null,
+      "location": "Biblioteca Pompeu Fabra, Plaça d’Occitània, Mataró, Catalunya, España",
+      "mode": "presencial",
+      "organizer": "TecnoCampus Mataró-Maresme, Ajuntament de Mataró, Diputació de Barcelona, Biblioteques del Maresme y Biblioteques de Mataró",
+      "official_url": "https://www.culturamataro.cat/agenda-cultura/2027-presentacio-de-la-7a-edicio-del-projecte-tecnogirl",
+      "scope": "catalunya",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-12-29T09:11:12+01:00"
+    },
+    {
       "id": "foro-mujeres-ia-territorio-gecos-2027-01-29",
       "name": "Foro Mujeres, IA y Territorio",
       "start_date": "2027-01-29",
@@ -577,14 +577,14 @@
       "start_date": "2027-02-17",
       "end_date": "2027-02-18",
       "deadline": null,
-      "location": "Holiday Inn Parktown, Johannesburg, Sudáfrica",
+      "location": "Sunnyside Park Holiday Inn, Parktown, Johannesburgo, Sudáfrica y online",
       "mode": "híbrido",
       "organizer": "SkillingSA",
       "official_url": "https://skillingsa.co.za/womenintechandsoftware2027/",
       "scope": "internacional",
       "event_type": "congreso",
       "language": "en",
-      "verified_at": "2026-11-14T09:10:00+01:00"
+      "verified_at": "2026-12-29T09:11:12+01:00"
     },
     {
       "id": "harvard-wecode-conference-2027-harvard",
@@ -750,6 +750,21 @@
       "event_type": "hackaton",
       "language": null,
       "verified_at": "2026-12-28T09:10:04+01:00"
+    },
+    {
+      "id": "hackhers-rutgers-women-computer-science-2027",
+      "name": "HackHERS 2027",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-28",
+      "deadline": null,
+      "location": "College Avenue Student Center, Rutgers University, Nueva Jersey, Estados Unidos",
+      "mode": "presencial",
+      "organizer": "Rutgers Women in Computer Science",
+      "official_url": "https://ruhackhers.org/",
+      "scope": "internacional",
+      "event_type": "hackaton",
+      "language": null,
+      "verified_at": "2026-12-29T09:11:12+01:00"
     },
     {
       "id": "catalonia-femhack-2027-mwcapital",
