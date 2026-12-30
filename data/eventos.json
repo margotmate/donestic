@@ -1,21 +1,6 @@
 {
-  "updated_at": "2026-12-29T09:11:12+01:00",
+  "updated_at": "2026-12-30T09:11:10+01:00",
   "events": [
-    {
-      "id": "ia-servicio-ocio-clara-campoamor-2026-12-29",
-      "name": "La IA al servicio de mi ocio",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "deadline": null,
-      "location": "Espacio de Igualdad Clara Campoamor, Villaverde, Madrid, España",
-      "mode": "presencial",
-      "organizer": "Espacio de Igualdad Clara Campoamor, Ayuntamiento de Madrid",
-      "official_url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Igualdad-y-diversidad/Espacios-de-Igualdad/Actividades-de-los-Espacios-de-Igualdad/La-IA-al-servicio-de-mi-ocio/?vgnextchannel=02d2eda461eaa710VgnVCM2000001f4a900aRCRD&vgnextfmt=default&vgnextoid=fcb2e1bfcf032a10VgnVCM100000891ecb1aRCRD",
-      "scope": "espana",
-      "event_type": "taller",
-      "language": null,
-      "verified_at": "2026-12-06T09:10:01+01:00"
-    },
     {
       "id": "monthly-women-tech-lunchtime-chat-nw-tech-women-2027-01-06",
       "name": "Monthly Women in Tech Lunchtime Chat",
@@ -527,6 +512,21 @@
       "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
+      "id": "women-ai-hackathon-nexus-2027-02-06",
+      "name": "Women in AI Hackathon: Build the Tool You Wish Existed",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "deadline": null,
+      "location": "West Monkton Village Hall, Monkton Heathfield, Taunton, Somerset, Reino Unido (10:00–16:00 GMT)",
+      "mode": "presencial",
+      "organizer": "Nexus Innovation Hub Ltd",
+      "official_url": "https://nexusinnovation.io/events/women-in-ai-hackathon",
+      "scope": "internacional",
+      "event_type": "hackaton",
+      "language": null,
+      "verified_at": "2026-12-30T09:11:10+01:00"
+    },
+    {
       "id": "womenhack-barcelona-2027-02-09",
       "name": "WomenHack - Barcelona",
       "start_date": "2027-02-09",
@@ -827,6 +827,21 @@
       "verified_at": "2026-11-14T09:10:00+01:00"
     },
     {
+      "id": "womentech-gdg-vicenza-2027-03-12",
+      "name": "Wome’nTech 2027",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "deadline": "2027-02-06",
+      "location": "Viest Hotel, Sala Palladio, Vicenza, Italia",
+      "mode": "presencial",
+      "organizer": "GDG Vicenza y Azure Meetup Veneto",
+      "official_url": "https://sessionize.com/womentech2027/",
+      "scope": "internacional",
+      "event_type": "jornada",
+      "language": "multilingüe",
+      "verified_at": "2026-12-30T09:11:10+01:00"
+    },
+    {
       "id": "dona-tech-labs-automatitzacio-2027-tecnocampus",
       "name": "Tallers Dona Tech Labs: Automatització i processos digitals",
       "start_date": "2027-03-16",
@@ -870,6 +885,21 @@
       "event_type": "congreso",
       "language": "en",
       "verified_at": "2026-11-20T09:10:02+01:00"
+    },
+    {
+      "id": "seattle-regatta-women-tech-2027-03-22",
+      "name": "Seattle Regatta 2027",
+      "start_date": "2027-03-22",
+      "end_date": "2027-03-26",
+      "deadline": null,
+      "location": "Varias sedes en Seattle, Washington, Estados Unidos",
+      "mode": "presencial",
+      "organizer": "Women in Tech Regatta",
+      "official_url": "https://womenintechregatta.com/seattle",
+      "scope": "internacional",
+      "event_type": "jornada",
+      "language": null,
+      "verified_at": "2026-12-30T09:11:10+01:00"
     },
     {
       "id": "everywoman-technology-awards-2027",
