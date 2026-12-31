@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:11:10+01:00",
+  "updated_at": "2026-12-31T09:10:48+01:00",
   "events": [
     {
       "id": "monthly-women-tech-lunchtime-chat-nw-tech-women-2027-01-06",
@@ -622,14 +622,14 @@
       "start_date": "2027-02-19",
       "end_date": "2027-02-19",
       "deadline": null,
-      "location": "La Nave, Madrid, España",
+      "location": "La Nave, calle Cifuentes 5, Villaverde, Madrid, España",
       "mode": "presencial",
       "organizer": "Fundación Conecta",
       "official_url": "https://lanavemadrid.com/event/iv-encuentro-de-la-nina-y-la-mujer-en-la-ciencia-inspirando-a-las-futuras-cientificas-e-ingenieras/",
       "scope": "espana",
       "event_type": "jornada",
       "language": null,
-      "verified_at": "2026-11-29T09:10:01+01:00"
+      "verified_at": "2026-12-31T09:10:48+01:00"
     },
     {
       "id": "mas-mujeres-en-ia-ie-google-2027-02-19",
@@ -712,14 +712,14 @@
       "start_date": "2027-02-25",
       "end_date": "2027-02-25",
       "deadline": null,
-      "location": "La Nave Nodriza, Madrid, España (dirección por confirmar)",
+      "location": "La Nave Nodriza, Casa del Lector, Matadero, Paseo de la Chopera 14, Madrid, España",
       "mode": "presencial",
       "organizer": "La Nave Nodriza y Ladies that UX Madrid",
       "official_url": "https://www.eventbrite.es/e/entradas-hacer-hueco-ladies-that-ux-2005531206827",
       "scope": "espana",
       "event_type": "taller",
       "language": null,
-      "verified_at": "2026-12-17T09:10:02+01:00"
+      "verified_at": "2026-12-31T09:10:48+01:00"
     },
     {
       "id": "ocwic-2027-ohio-celebration-women-computing",
