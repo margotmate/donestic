@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:10:48+01:00",
+  "updated_at": "2027-01-01T09:10:02+01:00",
   "events": [
     {
       "id": "monthly-women-tech-lunchtime-chat-nw-tech-women-2027-01-06",
@@ -30,6 +30,21 @@
       "scope": "online",
       "event_type": "jornada",
       "language": null
+    },
+    {
+      "id": "women-in-tech-women-who-build-gdg-upm-2027-01-10",
+      "name": "WOMEN IN TECH 2027 : WOMEN WHO BUILD",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "deadline": null,
+      "location": "Facultad de Informática y Tecnologías de la Información, Universiti Putra Malaysia, Serdang, Selangor, Malasia",
+      "mode": "presencial",
+      "organizer": "GDG on Campus Universiti Putra Malaysia",
+      "official_url": "https://gdg.community.dev/events/details/google-gdg-on-campus-universiti-putra-malaysia-selangor-malaysia-presents-women-in-tech-2027-women-who-build/",
+      "scope": "internacional",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2027-01-01T09:10:02+01:00"
     },
     {
       "id": "women-engineering-hackathon-noobsync-2027",
@@ -92,6 +107,21 @@
       "verified_at": "2026-11-29T09:10:01+01:00"
     },
     {
+      "id": "essex-women-in-tech-meetup-004-2027-01-14",
+      "name": "Essex Women in Tech: Meetup 004",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "deadline": null,
+      "location": "Thirst Drinks Syndicate, 23 Viaduct Road, Chelmsford, Reino Unido",
+      "mode": "presencial",
+      "organizer": "Essex Women in Tech",
+      "official_url": "https://www.eventbrite.com/e/essex-women-in-tech-meetup-004-tickets-2003991946859",
+      "scope": "internacional",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2027-01-01T09:10:02+01:00"
+    },
+    {
       "id": "margaret-awards-2027-jfd",
       "name": "Margaret Awards 2027",
       "start_date": "2026-11-04",
@@ -150,6 +180,21 @@
       "official_url": "https://gtia.org/gtia-north-america-global-women-in-tech-office-hours",
       "scope": "online",
       "event_type": "otro"
+    },
+    {
+      "id": "women-tech-data-ai-bridge-forum-2027-01-19",
+      "name": "Women in Tech, Data & AI | The Bridge Forum",
+      "start_date": "2027-01-19",
+      "end_date": "2027-01-19",
+      "deadline": null,
+      "location": "Phive, sala 2.02, 5 Parramatta Square, Parramatta, Australia (18:30 AEDT)",
+      "mode": "presencial",
+      "organizer": "The Bridge Forum",
+      "official_url": "https://www.meetup.com/en-au/women-in-tech-connect-grow/events/317872015/",
+      "scope": "internacional",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2027-01-01T09:10:02+01:00"
     },
     {
       "id": "grace-hopper-celebration-india-2027",
@@ -255,6 +300,21 @@
       "organizer": "TechNova",
       "official_url": "https://itstechnova.org/",
       "event_type": "hackaton"
+    },
+    {
+      "id": "nieuwjaarsborrel-dutch-women-in-tech-2027-01-22",
+      "name": "Nieuwjaarsborrel: samen vieren we onze Diversity Award!",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "deadline": null,
+      "location": "Locael Centraal, Kennemerplein 6, Haarlem, Países Bajos",
+      "mode": "presencial",
+      "organizer": "Dutch Women in Tech",
+      "official_url": "https://www.meetup.com/nl-nl/dutch-women-in-tech/events/317712014/",
+      "scope": "internacional",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2027-01-01T09:10:02+01:00"
     },
     {
       "id": "tech-intersections-2027-oakland",
