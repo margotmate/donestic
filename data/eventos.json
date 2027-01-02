@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:10:02+01:00",
+  "updated_at": "2027-01-02T09:10:01+01:00",
   "events": [
     {
       "id": "monthly-women-tech-lunchtime-chat-nw-tech-women-2027-01-06",
@@ -272,6 +272,21 @@
       "event_type": "otro"
     },
     {
+      "id": "mature-women-tech-brainstorm-2027-01-21",
+      "name": "Mature Women in Tech - 2027 Topics Brainstorm!",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "deadline": null,
+      "location": "Online (19:00, hora del Pacífico de Estados Unidos; 03:00 UTC del 22 de enero)",
+      "mode": "online",
+      "organizer": "Mature Women in Tech Meetup",
+      "official_url": "https://www.meetup.com/sfmaturewomenintech/events/314875124/",
+      "scope": "online",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2027-01-02T09:10:01+01:00"
+    },
+    {
       "id": "iniciacio-informatica-ii-omnia-verdum-2027-01-22",
       "name": "Iniciació a la informàtica II",
       "start_date": "2027-01-22",
@@ -540,6 +555,21 @@
       "event_type": "congreso",
       "language": null,
       "verified_at": "2026-12-23T09:11:13+01:00"
+    },
+    {
+      "id": "nyc-women-tech-founders-professionals-founders-club-2027-02-02",
+      "name": "NYC Women in Tech: Founders & Professionals Networking Night",
+      "start_date": "2027-02-02",
+      "end_date": "2027-02-02",
+      "deadline": null,
+      "location": "The Laurels Cafe and Bar, 231 2nd Avenue, Nueva York, Estados Unidos",
+      "mode": "presencial",
+      "organizer": "The Founders Club",
+      "official_url": "https://www.eventbrite.com/e/nyc-women-in-tech-founders-professionals-networking-night-tickets-2006616911198",
+      "scope": "internacional",
+      "event_type": "otro",
+      "language": null,
+      "verified_at": "2027-01-02T09:10:01+01:00"
     },
     {
       "id": "ai-product-leadership-womentech-2027-02-04",
